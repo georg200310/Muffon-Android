@@ -1,0 +1,961 @@
+{
+  "navigation": {
+    "home": "Домашняя страница",
+    "artists": "Исполнители",
+    "artist": "Исполнитель",
+    "albums": "Альбомы",
+    "albumGroups": "Группы альбомов",
+    "tracks": "Композиции",
+    "tags": "Метки",
+    "tag": "Метка",
+    "similar": "Похожие",
+    "images": "Изображения",
+    "lyrics": "Тексты",
+    "videos": "Видео",
+    "videoChannels": "Каналы видео",
+    "videoMixes": "Сборники видео",
+    "videoPlaylists": "Списки видео",
+    "top": "Популярное",
+    "topCollection": {
+      "artists": "Популярные исполнители",
+      "albums": "Популярные альбомы",
+      "tracks": "Популярные композиции",
+      "tags": "Популярные метки"
+    },
+    "releases": "Релизы",
+    "releasesCollection": {
+      "new": "Новые релизы",
+      "upcoming": "Ожидаемые релизы"
+    },
+    "new": "Новые",
+    "upcoming": "Ожидаемые",
+    "radio": "Радио",
+    "multitag": "Поиск по меткам",
+    "profiles": "Профили",
+    "feed": "Лента",
+    "posts": "Публикации",
+    "conversations": "Переписки",
+    "library": "Библиотека",
+    "recommendations": "Рекомендации",
+    "recommendationsCollection": {
+      "artists": "Рекомендованные исполнители",
+      "tracks": "Рекомендованные композиции"
+    },
+    "savedTracks": "Сохранённые композиции",
+    "playlists": "Списки",
+    "favorites": "Избранное",
+    "bookmarks": "Закладки",
+    "bookmarksCollection": {
+      "artists": "Закладки исполнителей",
+      "albums": "Закладки альбомов",
+      "tracks": "Закладки композиций",
+      "videos": "Закладки видео",
+      "videoChannels": "Закладки каналов видео",
+      "videoPlaylists": "Закладки списков видео"
+    },
+    "communities": "Сообщества",
+    "history": "История",
+    "historyCollection": {
+      "activity": "История активности",
+      "player": "История проигрывателя",
+      "browser": "История браузера"
+    },
+    "activity": "Активность",
+    "player": "Проигрыватель",
+    "browser": "Браузер",
+    "settings": "Настройки",
+    "model": {
+      "artists": "Исполнители {modelName}",
+      "albums": "Альбомы {modelName}",
+      "tracks": "Композиции {modelName}",
+      "tags": "Метки {modelName}",
+      "similar": "Похожие на {modelName}",
+      "images": "Изображения {modelName}",
+      "lyrics": "Текст {modelName}",
+      "videos": "Видео {modelName}",
+      "posts": "Публикации {modelName}",
+      "library": "Библиотека {modelName}",
+      "playlists": "Списки {modelName}",
+      "favorites": "Избранное {modelName}",
+      "favoritesCollection": {
+        "artists": "Избранные исполнители {modelName}",
+        "albums": "Избранные альбомы {modelName}",
+        "tracks": "Избранные композиции {modelName}",
+        "videos": "Избранные видео {modelName}"
+      },
+      "communities": "Сообщества {modelName}",
+      "shows": "Выступления {modelName}"
+    },
+    "search": "Поиск",
+    "queue": "Очередь",
+    "whatsNew": "Что нового",
+    "listenedRecently": "Недавно прослушанные",
+    "shows": "Выступления",
+    "listeningNow": "Слушает сейчас",
+    "help": "Помощь"
+  },
+  "errors": {
+    "badRequest": {
+      "header": "Неверный запрос",
+      "content": "Пожалуйста, сделайте запрос с правильными данными"
+    },
+    "forbidden": {
+      "header": "Запрещено",
+      "content": "У Вас нет прав для совершения данного действия"
+    },
+    "notFound": {
+      "header": "Ничего не найдено",
+      "content": "Пожалуйста, попробуйте поискать что-нибудь другое"
+    },
+    "internalServer": {
+      "header": "Ошибка сервера",
+      "content": "Пожалуйста, свяжитесь с нами для информации"
+    },
+    "badGateway": {
+      "header": "Ошибка удалённого сервера",
+      "content": "Пожалуйста, повторите попытку чуть позже"
+    },
+    "gatewayTimeout": {
+      "header": "Время ожидания истекло",
+      "content": "Пожалуйста, повторите попытку чуть позже"
+    },
+    "connection": {
+      "header": "Нет соединения",
+      "content": "Пожалуйста, повторите попытку чуть позже"
+    },
+    "client": {
+      "header": "Ошибка клиента",
+      "content": "Пожалуйста, свяжитесь с нами для информации"
+    }
+  },
+  "actions": {
+    "login": "Войти",
+    "logout": "Выйти",
+    "signup": "Зарегистрироваться",
+    "add": "Добавить",
+    "create": "Создать",
+    "edit": "Изменить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "clear": "Очистить",
+    "retry": "Повторить",
+    "post": "Опубликовать",
+    "send": "Отправить",
+    "next": "Дальше",
+    "upload": "Загрузить",
+    "back": "Назад",
+    "sendCode": "Отправить код",
+    "share": "Поделиться",
+    "search": "Искать",
+    "filter": "Отфильтровать",
+    "confirm": "Подтвердить",
+    "import": "Загрузить",
+    "close": "Закрыть",
+    "openLink": "Открыть ссылку",
+    "play": "Воспроизвести",
+    "shuffle": "Перемешать",
+    "loop": "Зациклить",
+    "reset": "Сбросить",
+    "addFrom": {
+      "search": "Из поиска",
+      "library": "Из библиотеки"
+    },
+    "importFrom": {
+      "drive": "С диска",
+      "account": "Из учётной записи"
+    },
+    "searchIn": {
+      "source": "Искать в источнике",
+      "sources": "Искать в источниках"
+    },
+    "searchFor": {
+      "video": "Искать видео",
+      "lyrics": "Искать текст"
+    },
+    "importFromAccount": {
+      "lastfm": "Загрузить из Last.FM",
+      "spotify": "Загрузить из Spotify"
+    },
+    "selectModel": {
+      "folder": "Выбрать папку"
+    },
+    "createModel": {
+      "playlist": "Создать список",
+      "community": "Создать сообщество",
+      "post": "Создать публикацию"
+    },
+    "addModel": {
+      "comment": "Добавить комментарий"
+    },
+    "addTo": {
+      "library": "Добавить в библиотеку",
+      "playlist": "Добавить в список",
+      "favorites": "Добавить в избранное",
+      "bookmarks": "Добавить в закладки",
+      "listened": "Добавить в прослушанное",
+      "watched": "Добавить в просмотренное",
+      "queue": "Добавить в очередь",
+      "savedTracks": "Добавить в сохранённые композиции"
+    },
+    "goTo": {
+      "video": "Перейти на страницу видео",
+      "library": "Перейти на страницу библиотеки",
+      "page": "Перейти на страницу"
+    },
+    "deleteFrom": {
+      "favorites": "Удалить из избранного",
+      "bookmarks": "Удалить из закладок",
+      "listened": "Удалить из прослушанного",
+      "watched": "Удалить из просмотренного"
+    },
+    "externalLink": {
+      "open": "Открыть внешнюю ссылку",
+      "original": "Исходная",
+      "streaming": "Для прослушивания"
+    }
+  },
+  "links": {
+    "playlists": "Все списки",
+    "communities": "Все сообщества"
+  },
+  "inputs": {
+    "search": "Поиск...",
+    "content": "Напишите что-нибудь..."
+  },
+  "modals": {
+    "delete": {
+      "header": {
+        "libraryModel": {
+          "artist": "Удалить исполнителя из библиотеки",
+          "album": "Удалить альбом из библиотеки",
+          "track": "Удалить композицию из библиотеки"
+        },
+        "recommendationModel": {
+          "artist": "Удалить исполнителя из рекомендаций",
+          "track": "Удалить композицию из рекомендаций"
+        },
+        "playlist": "Удалить список",
+        "playlistTrack": "Удалить композицию из списка",
+        "savedTrack": "Удалить композицию из сохранённых композиций",
+        "favorite": {
+          "artist": "Удалить исполнителя из избранного",
+          "album": "Удалить альбом из избранного",
+          "track": "Удалить композицию из избранного",
+          "video": "Удалить видео из избранного"
+        },
+        "bookmark": {
+          "artist": "Удалить исполнителя из закладок",
+          "album": "Удалить альбом из закладок",
+          "track": "Удалить композицию из закладок",
+          "video": "Удалить видео из закладок",
+          "videoChannel": "Удалить канал видео из закладок",
+          "videoPlaylist": "Удалить список видео из закладок"
+        },
+        "post": "Удалить публикацию",
+        "comment": "Удалить комментарий",
+        "community": "Удалить сообщество",
+        "account": "Удалить учётную запись",
+        "library": "Удалить библиотеку",
+        "history": {
+          "search": "Удалить историю поиска",
+          "activity": "Удалить историю активности",
+          "browser": "Удалить историю браузера",
+          "player": "Удалить историю проигрывателя"
+        }
+      },
+      "going": {
+        "libraryModel": "Вы собираетесь удалить {modelName} из своей библиотеки.",
+        "recommendationModel": "Вы собираетесь удалить {modelName} из своих рекомендаций.",
+        "playlist": "Вы собираетесь удалить {modelName} из своих списков.",
+        "playlistTrack": "Вы собираетесь удалить {modelName} из списка {parentModelName}.",
+        "savedTrack": "Вы собираетесь удалить {modelName} из своих сохранённых композиций.",
+        "favorite": "Вы собираетесь удалить {modelName} из своего избранного.",
+        "bookmark": "Вы собираетесь удалить {modelName} из своих закладок.",
+        "post": "Вы собираетесь удалить данную публикацию.",
+        "comment": "Вы собираетесь удалить данный комментарий.",
+        "community": "Вы собираетесь удалить данное сообщество.",
+        "account": "Вы собираетесь удалить Вашу учётную запись.",
+        "library": "Вы собираетесь удалить Вашу библиотеку.",
+        "history": {
+          "search": "Вы собираетесь удалить Вашу историю поиска.",
+          "activity": "Вы собираетесь удалить Вашу историю активности.",
+          "browser": "Вы собираетесь удалить Вашу историю браузера.",
+          "player": "Вы собираетесь удалить Вашу историю проигрывателя."
+        }
+      },
+      "also": {
+        "libraryModel": {
+          "artist": "Также удалятся все альбомы и композиции данного исполнителя.",
+          "album": "Также удалятся все композиции из данного альбома."
+        },
+        "playlist": "Также удалятся все композиции из данного списка.",
+        "community": "Также удалятся все публикации из данного сообщества.",
+        "account": [
+          "Также удалятся следующие Ваши данные:",
+          "<strong>- библиотека\n- рекомендации\n- списки\n- избранное\n- закладки\n- прослушанное\n- публикации с Вашей страницы\n- подписки\n- история</strong>",
+          "Эти данные останутся, но Ваш ник отображаться не будет:",
+          "<strong>- созданные публикации\n- созданные комментарии\n- переписки с Вами\n- созданные сообщества</strong>",
+          "А эти данные останутся без изменений:",
+          "<strong>- сохранённые композиции\n- фоновые изображения\n- настройки</strong>"
+        ],
+        "library": [
+          "Удалятся следующие Ваши данные:",
+          "<strong>- исполнители\n- альбомы\n- композиции\n- рекомендации</strong>"
+        ]
+      },
+      "undo": "Вы не сможете отменить это действие!",
+      "sure": "Вы уверены?"
+    }
+  },
+  "forms": {
+    "fields": {
+      "email": "Электронная почта",
+      "password": "Пароль",
+      "passwordConfirmation": "Подтверждение пароля",
+      "passwordResetCode": "Код для сброса пароля",
+      "nickname": "Ник",
+      "title": "Название",
+      "description": "Описание",
+      "gender": "Пол",
+      "birthdate": "Дата рождения",
+      "country": "Страна",
+      "city": "Город",
+      "status": "Статус",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "genders": {
+        "male": "Мужской",
+        "female": "Женский",
+        "other": "Другой"
+      },
+      "legal": {
+        "header": "Я согласен с {privacyPolicy} и {termsAndConditions}",
+        "privacyPolicy": "Политикой Конфиденциальности",
+        "termsAndConditions": "Условиями Использования"
+      },
+      "remember": "Запомнить меня",
+      "asCommunity": "От имени сообщества"
+    },
+    "extra": "Дополнительная информация",
+    "errors": {
+      "notFound": "Профиль не найден",
+      "notEmpty": {
+        "email": "Электронная почта пуста",
+        "password": "Пароль пуст",
+        "passwordConfirmation": "Подтверждение пароля пусто",
+        "passwordResetCode": "Код для сброса пароля пуст",
+        "nickname": "Ник пуст",
+        "title": "Название пусто",
+        "clientId": "Client ID пуст",
+        "clientSecret": "Client secret пуст",
+        "legal": "Вы должны согласиться с Политикой Конфиденциальности и Условиями Использования"
+      },
+      "invalid": {
+        "email": "Неверный адрес электронной почты"
+      },
+      "taken": {
+        "email": "Адрес электронной почты занят",
+        "nickname": "Ник занят",
+        "title": "Название занято"
+      },
+      "tooShort": {
+        "password": "Пароль слишком короткий"
+      },
+      "tooLong": {
+        "nickname": "Ник слишком длинный"
+      },
+      "confirmation": {
+        "passwordConfirmation": "Пароль и его подтверждение не совпадают"
+      },
+      "wrong": {
+        "password": "Неправильный пароль",
+        "passwordResetCode": "Неправильный код для сброса пароля"
+      }
+    },
+    "confirm": {
+      "password": "Пожалуйста, подтвердите Ваш пароль:"
+    }
+  },
+  "notifications": {
+    "scrobbled": "Композиция {trackFullTitle} была заскробблена",
+    "added": {
+      "queue": {
+        "track": "Композиция {trackFullTitle} была добавлена в очередь",
+        "tracks": "{counter} было добавлено в очередь | {counter} была добавлена в очередь | {counter} было добавлено в очередь"
+      },
+      "savedTracks": {
+        "track": "Композиция {trackFullTitle} была добавлена в сохранённые композиции"
+      }
+    },
+    "updated": {
+      "profile": "Профиль был обновлён",
+      "post": "Публикация была обновлена",
+      "comment": "Комментарий был обновлён",
+      "playlist": "Список {playlistTitle} был обновлён",
+      "community": "Сообщество {communityTitle} было обновлено"
+    },
+    "deleted": {
+      "libraryModel": {
+        "artist": "Исполнитель {modelName} был удалён из Вашей библиотеки",
+        "album": "Альбом {modelName} был удалён из Вашей библиотеки",
+        "track": "Композиция {modelName} была удалена из Вашей библиотеки"
+      },
+      "playlist": "Список {playlistTitle} был удалён",
+      "community": "Сообщество {communityTitle} было удалено",
+      "account": "Ваша учётная запись была удалена",
+      "library": "Ваша библиотека была удалена",
+      "history": {
+        "search": "История поиска была удалена",
+        "activity": "История активности была удалена",
+        "browser": "История браузера была удалена",
+        "player": "История проигрывателя была удалена"
+      }
+    },
+    "copied": "Ссылка скопирована в буфер обмена",
+    "cleared": {
+      "cache": "Кэш был очищен",
+      "searchHistory": "История поиска была очищена"
+    },
+    "restartToApply": "Настройка была сохранена и будет применена при следующем запуске приложения"
+  },
+  "counters": {
+    "nominative": {
+      "artists": "{count} исполнителей | {count} исполнитель | {count} исполнителя",
+      "albums": "{count} альбомов | {count} альбом | {count} альбома",
+      "tracks": "{count} композиций | {count} композиция | {count} композиции",
+      "videos": "{count} видео",
+      "files": "{count} файлов | {count} файл | {count} файла",
+      "plays": "{count} воспроизведений | {count} воспроизведение | {count} воспроизведения",
+      "followers": "{count} подписчиков | {count} подписчик | {count} подписчика",
+      "following": "{count} подписок | {count} подписка | {count} подписки",
+      "members": "{count} участников | {count} участник | {count} участника",
+      "playlists": "{count} списков | {count} список | {count} списка"
+    },
+    "genitive": {
+      "artists": "{count} исполнителей | {count} исполнителя",
+      "albums": "{count} альбомов | {count} альбома",
+      "tracks": "{count} композиций | {count} композиции",
+      "files": "{count} файлов | {count} файла",
+      "plays": "{count} воспроизведений | {count} воспроизведения",
+      "playlists": "{count} списков | {count} списка"
+    },
+    "accusative": {
+      "artists": "{count} исполнителей | {count} исполнителя | {count} исполнителей",
+      "albums": "{count} альбомов | {count} альбом | {count} альбома",
+      "tracks": "{count} композиций | {count} композицию | {count} композиции",
+      "files": "{count} файлов | {count} файл | {count} файла",
+      "playlists": "{count} списков | {count} список | {count} списка"
+    }
+  },
+  "select": {
+    "source": "Выбрать источник:",
+    "type": "Выбрать тип:",
+    "album": "Выбрать альбом:",
+    "group": "Выбрать группу альбомов:",
+    "artist": "Выбрать исполнителя:",
+    "track": "Выбрать композицию:",
+    "country": "Выбрать страну:",
+    "video": "Выбрать видео:",
+    "lyrics": "Выбрать текст:"
+  },
+  "sources": {
+    "audio": "Аудио",
+    "other": "Прочие",
+    "albumTypes": {
+      "album": "Альбом",
+      "group": "Группа альбомов",
+      "track": "Композиция"
+    },
+    "albumsTypes": {
+      "album": "Альбомы",
+      "single": "Синглы",
+      "ep": "EP",
+      "singleEp": "Синглы / EP",
+      "compilation": "Сборники",
+      "video": "Видео",
+      "misc": "Разное",
+      "appearance": "С участием",
+      "live": "Живые выступления"
+    }
+  },
+  "player": {
+    "variants": "Варианты ({count})",
+    "audio": {
+      "bitrate": "{value} кбит/с",
+      "equalizer": {
+        "decibel": "{value} дБ",
+        "hertz": "{value} Гц",
+        "kilohertz": "{value} кГц"
+      }
+    }
+  },
+  "settings": {
+    "tabs": {
+      "app": "Приложение",
+      "profile": "Профиль",
+      "connections": "Подключения"
+    },
+    "sections": {
+      "interface": "Интерфейс",
+      "theme": "Тема",
+      "window": "Окно",
+      "tabs": "Вкладки",
+      "sidebar": "Боковая панель",
+      "video": "Видео",
+      "data": "Данные",
+      "info": "Информация",
+      "account": "Учётная запись",
+      "system": "Системные",
+      "updates": "Обновления"
+    },
+    "options": {
+      "app": {
+        "interface": {
+          "language": "Язык",
+          "timezone": "Часовой пояс",
+          "infiniteScroll": "Бесконечная прокрутка",
+          "artistPopup": "Показывать информацию об исполнителе при наведении на ссылку",
+          "innerCounters": "Показывать счётчики слушателей muffon",
+          "cachePages": "Кэшировать страницы",
+          "scale": "Масштаб"
+        },
+        "theme": {
+          "dark": "Тёмный режим",
+          "system": "Системная тема",
+          "background": "Фон",
+          "transparency": "Прозрачность"
+        },
+        "window": {
+          "maximize": "Разворачивать на весь экран при запуске",
+          "quit": "Выйти при закрытии",
+          "showTrayIcon": "Показывать иконку на системной панели"
+        },
+        "tabs": {
+          "newTabSwitch": "Переключаться на новую вкладку",
+          "closeOnQuit": "Закрывать вкладки при выходе"
+        },
+        "search": {
+          "source": "Источник",
+          "scope": "Область поиска",
+          "resultsFullSize": "Показывать результаты в полном размере"
+        },
+        "player": {
+          "audioSources": "Источники аудио (по приоритету)",
+          "automatch": "Подбирать подходящее аудио к композиции",
+          "bitrate": "Показывать битрейт аудио",
+          "album": "Показывать альбом",
+          "equalizer": "Показывать эквалайзер",
+          "focusPlaying": "Фокус на текущей композиции",
+          "pauseOnVideoPlay": "Приостанавливать при воспроизведении видео"
+        },
+        "queue": {
+          "autoplay": "Автовоспроизведение",
+          "clear": "Очищать при закрытии проигрывателя"
+        },
+        "video": {
+          "autoplay": "Автовоспроизведение",
+          "pauseOnAudioPlay": "Приостанавливать при воспроизведении аудио",
+          "openLinksInNewTab": "Открывать ссылки в новой вкладке",
+          "focusPlaying": "Фокус на текущем видео"
+        },
+        "recommendations": {
+          "hideLibraryArtists": "Скрывать исполнителей из библиотеки",
+          "tracksCount": "с количеством композиций",
+          "hideListenedArtists": "Скрывать прослушанных исполнителей",
+          "hideLibraryTracks": "Скрывать композиции из библиотеки",
+          "hideListenedTracks": "Скрывать прослушанные композиции"
+        },
+        "top": {
+          "country": "Страна по умолчанию"
+        },
+        "lyrics": {
+          "annotations": "Показывать аннотации"
+        },
+        "history": {
+          "search": {
+            "delete": "Удалить историю поиска"
+          },
+          "activity": {
+            "save": "Сохранять историю активности",
+            "delete": "Удалить историю активности"
+          },
+          "player": {
+            "save": "Сохранять историю проигрывателя",
+            "delete": "Удалить историю проигрывателя"
+          },
+          "browser": {
+            "save": "Сохранять историю браузера",
+            "delete": "Удалить историю браузера"
+          }
+        },
+        "system": {
+          "cache": {
+            "enable": "Включить кэш",
+            "clear": "Очистить кэш"
+          }
+        },
+        "updates": {
+          "check": "Проверять новые версии",
+          "auto": "Включить автообновление",
+          "autoWarning": "Автообновление на Linux всё ещё находится в экспериментальной стадии и может содержать ошибки.\nВ процессе автобновления приложение может временно зависнуть.\nПожалуйста, не закрывайте приложение принудительно; оно закроется автоматически как только обновление завершится.\n\nЧтобы узнать подробности и быть в курсе решения этой проблемы, перейдите по [a link=issue]этой ссылке[/a]."
+        }
+      },
+      "profile": {
+        "player": {
+          "playing": "Показывать текущую композицию на странице"
+        },
+        "data": {
+          "account": {
+            "delete": "Удалить учётную запись"
+          },
+          "library": {
+            "delete": "Удалить библиотеку"
+          }
+        }
+      },
+      "connections": {
+        "lastfm": {
+          "scrobbling": "Скробблинг",
+          "scrobbleNotifications": "Уведомления о скробблах",
+          "scrobblePercent": "Скробблить после"
+        },
+        "spotify": {
+          "link": {
+            "description": "Чтобы подключить Вашу учётную запись Spotify, пожалуйста, воспользуйтесь [a link=guide]этой инструкцией[/a]."
+          }
+        },
+        "discord": {
+          "richPresence": {
+            "header": "Включить Rich Presence",
+            "client": "Перед включением убедитесь, что Ваш настольный клиент Discord запущен",
+            "buttons": {
+              "header": "Кнопки",
+              "select": {
+                "first": "Выбрать первую:",
+                "second": "Выбрать вторую:"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "track": {
+    "source": "Из {source}"
+  },
+  "recommended": {
+    "header": "Рекомендовано Вам",
+    "based": "На основе Ваших:"
+  },
+  "signup": {
+    "text": "Нет учётной записи?",
+    "link": "Зарегистрироваться"
+  },
+  "login": {
+    "text": "Уже зарегистрированы?",
+    "link": "Войти"
+  },
+  "passwordReset": {
+    "text": "Забыли пароль?",
+    "link": "Сбросить",
+    "code": {
+      "sent": "Код для сброса пароля был отправлен на Вашу почту"
+    },
+    "updated": {
+      "header": "Ваш пароль был обновлён",
+      "content": "Теперь можете вернуться и войти"
+    }
+  },
+  "guest": {
+    "continue": "Продолжить как гость",
+    "nickname": "Гость"
+  },
+  "roles": {
+    "creator": "Создатель"
+  },
+  "relationships": {
+    "followed": "Подписан(-а) на Вас",
+    "following": "Вы подписаны",
+    "follow": "Подписаться",
+    "unfollow": "Отписаться"
+  },
+  "memberships": {
+    "joined": "Вы вступили",
+    "join": "Вступить",
+    "leave": "Покинуть"
+  },
+  "message": {
+    "send": "Отправить сообщение",
+    "sent": {
+      "header": "Сообщение было отправлено",
+      "content": "Перейти к переписке"
+    }
+  },
+  "compatibility": {
+    "header": "Ваш уровень совместимости с {profileNickname}",
+    "common": "Из общего у вас:"
+  },
+  "recommendation": {
+    "similar": "В похожих у {counter}:"
+  },
+  "get": {
+    "active": "Получение {count} из {counter}..."
+  },
+  "import": {
+    "lastfm": {
+      "historyVisible": "Перед загрузкой убедитесь, что Ваша история прослушиваний на Last.FM открыта."
+    },
+    "active": "Загрузка {count} из {counter}...",
+    "success": {
+      "header": {
+        "files": "{counter} было загружено | {counter} был загружен | {counter} было загружено",
+        "tracks": "{counter} было загружено | {counter} была загружена | {counter} было загружено",
+        "playlists": "{counter} было загружено | {counter} был загружен | {counter} было загружено"
+      },
+      "content": "Возможно, Вы захотите проверить данные перед сохранением"
+    },
+    "error": {
+      "files": "{counter} не удалось загрузить. Пожалуйста, убедитесь, что метаданные правильного формата:"
+    }
+  },
+  "save": {
+    "active": "Сохранение {count} из {counter}...",
+    "success": {
+      "library": {
+        "artists": "{counter} было добавлено в библиотеку | {counter} был добавлен в библиотеку | {counter} было добавлено в библиотеку",
+        "albums": "{counter} было добавлено в библиотеку | {counter} был добавлен в библиотеку | {counter} было добавлено в библиотеку",
+        "tracks": "{counter} было добавлено в библиотеку | {counter} была добавлена в библиотеку | {counter} было добавлено в библиотеку"
+      },
+      "playlist": {
+        "artists": "{counter} было добавлено в список | {counter} был добавлен в список | {counter} было добавлено в список",
+        "albums": "{counter} было добавлено в список | {counter} был добавлен в список | {counter} было добавлено в список",
+        "tracks": "{counter} было добавлено в список | {counter} была добавлена в список | {counter} было добавлено в список"
+      },
+      "playlists": {
+        "playlists": "{counter} было добавлено в списки | {counter} был добавлен в списки | {counter} было добавлено в списки"
+      },
+      "favorites": {
+        "tracks": "{counter} было добавлено в избранное | {counter} была добавлена в избранное | {counter} было добавлено в избранное"
+      }
+    },
+    "error": "{counter} не удалось добавить:"
+  },
+  "delete": {
+    "active": "Удаление {count} из {counter}..."
+  },
+  "connections": {
+    "connect": "Подключить учётную запись",
+    "confirm": {
+      "token": "Сейчас откроется Ваш браузер. Подтвердите в нём подключение и снова нажмите на эту кнопку.",
+      "code": "Сейчас откроется Ваш браузер. Подтвердите в нём подключение, вставьте полученный код и снова нажмите на эту кнопку."
+    },
+    "disconnect": "Отключить учётную запись"
+  },
+  "accounts": {
+    "premium": "Премиум"
+  },
+  "noCollection": {
+    "header": {
+      "artists": "Нет исполнителей",
+      "albums": "Нет альбомов",
+      "groups": "Нет групп альбомов",
+      "tracks": "Нет композиций",
+      "similar": "Нет похожих",
+      "tags": "Нет меток",
+      "posts": "Нет публикаций",
+      "feed": "Нет публикаций",
+      "conversations": "Нет переписок",
+      "messages": "Нет сообщений",
+      "followers": "Нет подписчиков",
+      "following": "Нет подписок",
+      "recommendations": "Нет рекомендаций",
+      "playlists": "Нет списков",
+      "communities": "Нет сообществ",
+      "members": "Нет участников",
+      "videos": "Нет видео",
+      "videoChannels": "Нет каналов видео",
+      "videoMixes": "Нет сборников видео",
+      "videoPlaylists": "Нет списков видео",
+      "listeners": "Нет слушателей",
+      "images": "Нет изображений",
+      "events": "Нет событий",
+      "profiles": "Нет профилей",
+      "shows": "Нет выступлений",
+      "pages": "Нет страниц",
+      "lyrics": "Нет текстов"
+    },
+    "content": "Похоже, здесь ничего нет"
+  },
+  "deleted": {
+    "artist": "Исполнитель был удалён",
+    "album": "Альбом был удалён",
+    "track": "Композиция была удалена",
+    "recommendation": "Рекомендация была удалена",
+    "playlist": "Список был удалён",
+    "post": "Публикация была удалена",
+    "comment": "Комментарий был удалён",
+    "video": "Видео было удалено",
+    "videoChannel": "Канал видео был удалён",
+    "videoPlaylist": "Список видео был удалён"
+  },
+  "messages": {
+    "welcome": "Приветствую, {profileNickname}"
+  },
+  "profile": {
+    "wasOnline": "Был(-а) в сети"
+  },
+  "feed": {
+    "global": "Глобальная лента"
+  },
+  "about": {
+    "license": "Лицензия {license}",
+    "homepage": "Домашняя страница",
+    "contact": "Связаться"
+  },
+  "private": {
+    "playlist": "Приватный",
+    "profile": "Приватный"
+  },
+  "privateModel": {
+    "video": "Приватное видео"
+  },
+  "donate": {
+    "header": "Пожертвовать",
+    "content": [
+      "muffon - это некоммерческий проект, в котором нет ни рекламы, ни каких-либо платных функций или содержимого.",
+      "Однако, конечно же, он не может существовать без средств, которые нужны на его разработку и инфраструктуру.",
+      "Много времени и усилий было вложено в создание данного проекта, и было бы здорово, если бы всё вложенное окупилось.",
+      "Поэтому я прошу Вашей помощи в поддержке muffon.",
+      "<strong>Хотите ли Вы сделать пожертвование?</strong>"
+    ],
+    "actions": {
+      "decline": "Нет, спасибо",
+      "later": "Может, позже",
+      "accept": "Да, конечно"
+    }
+  },
+  "lists": {
+    "simple": "Простой список",
+    "table": "Таблица",
+    "extended": "Подробный список"
+  },
+  "orders": {
+    "createdDesc": "Более новые",
+    "createdAsc": "Более старые",
+    "updatedDesc": "Недавно обновлённые",
+    "updatedAsc": "Давно обновлённые",
+    "artistsCountDesc": "Больше исполнителей",
+    "artistsCountAsc": "Меньше исполнителей",
+    "albumsCountDesc": "Больше альбомов",
+    "albumsCountAsc": "Меньше альбомов",
+    "tracksCountDesc": "Больше композиций",
+    "tracksCountAsc": "Меньше композиций",
+    "followersCountDesc": "Больше подписчиков",
+    "followersCountAsc": "Меньше подписчиков",
+    "joinedDesc": "Недавно вступили",
+    "joinedAsc": "Давно вступили",
+    "membersCountDesc": "Больше участников",
+    "membersCountAsc": "Меньше участников",
+    "listenersCountDesc": "Больше слушателей",
+    "listenersCountAsc": "Меньше слушателей"
+  },
+  "deletedModel": {
+    "profile": "Удалённый профиль",
+    "playlist": "Удалённый список",
+    "community": "Удалённое сообщество",
+    "video": "Удалённое видео"
+  },
+  "events": {
+    "created": {
+      "profile": "Создан профиль",
+      "bookmarkAlbum": "Альбом {modelName} добавлен в закладки",
+      "bookmarkArtist": "Исполнитель {modelName} добавлен в закладки",
+      "bookmarkTrack": "Композиция {modelName} добавлена в закладки",
+      "bookmarkVideo": "Видео {modelName} добавлено в закладки",
+      "bookmarkVideoChannel": "Канал видео {modelName} добавлен в закладки",
+      "bookmarkVideoPlaylist": "Список видео {modelName} добавлен в закладки",
+      "favoriteAlbum": "Альбом {modelName} добавлен в избранное",
+      "favoriteArtist": "Исполнитель {modelName} добавлен в избранное",
+      "favoriteTrack": "Композиция {modelName} добавлена в избранное",
+      "favoriteVideo": "Видео {modelName} добавлено в избранное",
+      "libraryAlbum": "Альбом {modelName} добавлен в библиотеку",
+      "libraryArtist": "Исполнитель {modelName} добавлен в библиотеку",
+      "libraryTrack": "Композиция {modelName} добавлена в библиотеку",
+      "listenedAlbum": "Альбом {modelName} добавлен в прослушанное",
+      "listenedArtist": "Исполнитель {modelName} добавлен в прослушанное",
+      "listenedTrack": "Композиция {modelName} добавлена в прослушанное",
+      "watchedVideo": "Видео {modelName} добавлено в просмотренное",
+      "playlistTrack": "Композиция {modelName} добавлена в список {playlistTitle}",
+      "community": "Создано сообщество {modelName}",
+      "relationship": "Вы подписались на {modelName}",
+      "post": "Создана публикация {modelName}",
+      "postComment": "Создан комментарий {modelName}",
+      "playlist": "Создан список {modelName}",
+      "conversation": "Вы начали переписку с {modelName}",
+      "membership": "Вы вступили в сообщество {modelName}"
+    },
+    "updated": {
+      "profile": "Обновлён профиль",
+      "community": "Обновлено сообщество {modelName}",
+      "post": "Обновлена публикация {modelName}",
+      "postComment": "Обновлён комментарий {modelName}",
+      "playlist": "Обновлён список {modelName}"
+    },
+    "deleted": {
+      "bookmarkAlbum": "Альбом {modelName} удалён из закладок",
+      "bookmarkArtist": "Исполнитель {modelName} удалён из закладок",
+      "bookmarkTrack": "Композиция {modelName} удалена из закладок",
+      "bookmarkVideo": "Видео {modelName} удалено из закладок",
+      "bookmarkVideoChannel": "Канал видео {modelName} удалён из закладок",
+      "bookmarkVideoPlaylist": "Список видео {modelName} удалён из закладок",
+      "favoriteAlbum": "Альбом {modelName} удалён из избранного",
+      "favoriteArtist": "Исполнитель {modelName} удалён из избранного",
+      "favoriteTrack": "Композиция {modelName} удалена из избранного",
+      "favoriteVideo": "Видео {modelName} удалено из избранного",
+      "libraryAlbum": "Альбом {modelName} удалён из библиотеки",
+      "libraryArtist": "Исполнитель {modelName} удалён из библиотеки",
+      "libraryTrack": "Композиция {modelName} удалена из библиотеки",
+      "listenedAlbum": "Альбом {modelName} удалён из прослушанного",
+      "listenedArtist": "Исполнитель {modelName} удалён из прослушанного",
+      "listenedTrack": "Композиция {modelName} удалена из прослушанного",
+      "watchedVideo": "Видео {modelName} удалено из просмотренного",
+      "playlistTrack": "Композиция {modelName} удалена из списка {playlistTitle}",
+      "community": "Удалено сообщество {modelName}",
+      "recommendationArtist": "Исполнитель {modelName} удалён из рекомендаций",
+      "recommendationTrack": "Композиция {modelName} удалена из рекомендаций",
+      "relationship": "Вы отписались от {modelName}",
+      "post": "Удалена публикация {modelName}",
+      "postComment": "Удалён комментарий {modelName}",
+      "playlist": "Удалён список {modelName}",
+      "membership": "Вы покинули сообщество {modelName}"
+    }
+  },
+  "created": {
+    "profile": "На muffon с",
+    "library": "В библиотеке с",
+    "community": "Было создано"
+  },
+  "filter": {
+    "include": {
+      "artists": "С исполнителями",
+      "tags": "С метками"
+    },
+    "exclude": {
+      "artists": "Без исполнителей",
+      "tags": "Без меток"
+    }
+  },
+  "keyboardShortcuts": {
+    "header": "Комбинации клавиш",
+    "search": "Показать панель поиска",
+    "audioBackward": "Промотать аудио назад",
+    "audioForward": "Промотать аудио вперёд",
+    "radioNextTrack": "Следующая композиция радио"
+  },
+  "online": "В сети",
+  "error": "Ошибка",
+  "more": "Ещё...",
+  "loading": "Загрузка...",
+  "warning": "Предупреждение"
+}

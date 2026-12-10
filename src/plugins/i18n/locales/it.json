@@ -1,0 +1,932 @@
+{
+  "navigation": {
+    "home": "Pagina principale",
+    "artists": "Artisti",
+    "artist": "Artista",
+    "albums": "Album",
+    "albumGroups": "Gruppi album",
+    "tracks": "Brani",
+    "tags": "Tag",
+    "tag": "Tag",
+    "similar": "Simili",
+    "images": "Immagini",
+    "lyrics": "Testo",
+    "videos": "Video",
+    "videoChannels": "Canali video",
+    "videoMixes": "Mix video",
+    "videoPlaylists": "Playlist di video",
+    "top": "Top",
+    "topCollection": {
+      "artists": "Top artisti",
+      "albums": "Top album",
+      "tracks": "Top brani",
+      "tags": "Top tag"
+    },
+    "releases": "Rilasci",
+    "releasesCollection": {
+      "new": "Novità",
+      "upcoming": "In arrivo"
+    },
+    "new": "Novità",
+    "upcoming": "In arrivo",
+    "radio": "Radio",
+    "multitag": "Ricerca multi-tag",
+    "profiles": "Profili",
+    "feed": "Feed",
+    "posts": "Post",
+    "conversations": "Conversazioni",
+    "library": "Libreria",
+    "recommendations": "Suggerimenti",
+    "recommendationsCollection": {
+      "artists": "Artisti suggeriti",
+      "tracks": "Brani suggeriti"
+    },
+    "savedTracks": "Brani salvati",
+    "playlists": "Playlist",
+    "favorites": "Preferiti",
+    "bookmarks": "Segnalibri",
+    "bookmarksCollection": {
+      "artists": "Artisti salvati",
+      "albums": "Album salvati",
+      "tracks": "Brani salvati",
+      "videos": "Video salvati",
+      "videoChannels": "Canali video salvati",
+      "videoPlaylists": "Playlist di video salvate"
+    },
+    "communities": "Community",
+    "history": "Cronologia",
+    "historyCollection": {
+      "activity": "Cronologia Attività",
+      "player": "Cronologia riproduttore",
+      "browser": "Cronologia del browser"
+    },
+    "activity": "Attività",
+    "player": "Riproduttore",
+    "browser": "Browser",
+    "settings": "Impostazioni",
+    "model": {
+      "artists": "{modelName} artista",
+      "albums": "{modelName} album",
+      "tracks": "{modelName} brani",
+      "tags": "{modelName} tag",
+      "similar": "{modelName} simili",
+      "images": "{modelName} immagini",
+      "lyrics": "Testo di {modelName}",
+      "videos": "{modelName} video",
+      "posts": "{modelName} post",
+      "library": "{modelName} library",
+      "playlists": "{modelName} playlist",
+      "favorites": "{modelName} preferiti",
+      "favoritesCollection": {
+        "artists": "{modelName} artisti preferiti",
+        "albums": "{modelName} album preferiti",
+        "tracks": "{modelName} brani preferiti",
+        "videos": "{modelName} video preferiti"
+      },
+      "communities": "{modelName} community",
+      "shows": "Show di {modelName}"
+    },
+    "search": "Ricerca",
+    "queue": "Coda",
+    "whatsNew": "Novità",
+    "listenedRecently": "Ascoltati di recente",
+    "shows": "Show",
+    "listeningNow": "Ascoltando adesso",
+    "help": "Aiuto"
+  },
+  "errors": {
+    "badRequest": {
+      "header": "Richiesta non conforme",
+      "content": "Per favore, effettua una richiesta con dati validi"
+    },
+    "forbidden": {
+      "header": "Proibito",
+      "content": "Non hai i permessi per effettuare quest’azione"
+    },
+    "notFound": {
+      "header": "Non è stato trovato nulla",
+      "content": "Per favore, prova a cercare qualcos’altro"
+    },
+    "internalServer": {
+      "header": "Errore server interno",
+      "content": "Per favore, contattaci per maggiori informazioni"
+    },
+    "badGateway": {
+      "header": "Errore server remoto",
+      "content": "Per favore, riprova tra un istante"
+    },
+    "gatewayTimeout": {
+      "header": "Timeout server remoto",
+      "content": "Per favore, riprova tra un istante"
+    },
+    "connection": {
+      "header": "Connessione interrotta",
+      "content": "Per favore, riprova tra un istante"
+    },
+    "client": {
+      "header": "Errore del client",
+      "content": "Per favore, contattaci per maggiori informazioni"
+    }
+  },
+  "actions": {
+    "login": "Accedi",
+    "logout": "Esci",
+    "signup": "Registrati",
+    "add": "Aggiungi",
+    "create": "Crea",
+    "edit": "Modifica",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Cancella",
+    "clear": "Svuota",
+    "retry": "Riprova",
+    "post": "Posta",
+    "send": "Invia",
+    "next": "Successivo",
+    "upload": "Carica",
+    "back": "Precedente",
+    "sendCode": "Invia codice",
+    "share": "Condividi",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "confirm": "Conferma",
+    "import": "Importa",
+    "close": "Chiudi",
+    "openLink": "Apri il link",
+    "play": "Riproduci",
+    "shuffle": "Riproduzione casuale",
+    "loop": "Loop",
+    "addFrom": {
+      "search": "Da ricerca",
+      "library": "Da libreria"
+    },
+    "importFrom": {
+      "drive": "Da questo computer",
+      "account": "Da account"
+    },
+    "searchIn": {
+      "source": "Cerca dalla fonte",
+      "sources": "Cerca dalle fonti"
+    },
+    "searchFor": {
+      "video": "Cerca video",
+      "lyrics": "Cerca testo"
+    },
+    "importFromAccount": {
+      "lastfm": "Importa da Last.FM",
+      "spotify": "Importa da Spotify"
+    },
+    "selectModel": {
+      "folder": "Seleziona cartella"
+    },
+    "createModel": {
+      "playlist": "Crea playlist",
+      "community": "Crea community",
+      "post": "Crea post"
+    },
+    "addModel": {
+      "comment": "Aggiungi commento"
+    },
+    "addTo": {
+      "library": "Aggiungi alla libreria",
+      "playlist": "Aggiungi alla playlist",
+      "favorites": "Aggiungi ai preferiti",
+      "bookmarks": "Aggiungi ai segnalibri",
+      "listened": "Aggiungi agli ascoltati",
+      "watched": "Aggiungi ai visualizzati",
+      "queue": "Aggiungi in coda",
+      "savedTracks": "Aggiungi ai brani salvati"
+    },
+    "deleteFrom": {
+      "favorites": "Rimuovi dai preferiti",
+      "bookmarks": "Rimuovi dai segnalibri",
+      "listened": "Rimuovi dagli ascolti",
+      "watched": "Rimuovi dai visualizzati"
+    },
+    "externalLink": {
+      "open": "Apri link esterno",
+      "original": "Originale",
+      "streaming": "Streaming"
+    }
+  },
+  "links": {
+    "playlists": "Tutte le playlist",
+    "communities": "Tutte le community"
+  },
+  "inputs": {
+    "search": "Cerca...",
+    "content": "Scrivi qualcosa..."
+  },
+  "modals": {
+    "delete": {
+      "header": {
+        "libraryModel": {
+          "artist": "Rimuovi artista dalla libreria",
+          "album": "Rimuovi album dalla libreria",
+          "track": "Rimuovi brano dalla libreria"
+        },
+        "recommendationModel": {
+          "artist": "Elimina artista dai suggeriti",
+          "track": "Elimina brano dai suggeriti"
+        },
+        "playlist": "Rimuovi playlist",
+        "playlistTrack": "Rimuovi brano dalla playlist",
+        "savedTrack": "Rimuovi brano dai brani salvati",
+        "favorite": {
+          "artist": "Rimuovi artista dai preferiti",
+          "album": "Rimuovi album dai preferiti",
+          "track": "Rimuovi brano dai preferiti",
+          "video": "Rimuovi video dai preferiti"
+        },
+        "bookmark": {
+          "artist": "Rimuovi artista dai segnalibri",
+          "album": "Rimuovi album dai segnalibri",
+          "track": "Rimuovi brano dai segnalibri",
+          "video": "Rimuovi video dai segnalibri",
+          "videoChannel": "Rimuovi il canale video dai segnalibri",
+          "videoPlaylist": "Rimuovi la playlist di video dai segnalibri"
+        },
+        "post": "Elimina post",
+        "comment": "Elimina commento",
+        "community": "Elimina community",
+        "account": "Elimina account",
+        "library": "Elimina libreria",
+        "history": {
+          "search": "Elimina cronologia delle ricerche",
+          "activity": "Elimina la cronologia delle attività",
+          "browser": "Elimina la cronologia del browser",
+          "player": "Elimina la cronologia di riproduzione"
+        }
+      },
+      "going": {
+        "libraryModel": "Stai per rimuovere {modelName} dalla libreria.",
+        "recommendationModel": "Stai per rimuovere {modelName} dai suggerimenti.",
+        "playlist": "Stai per rimuovere {modelName} dalle tue playlist.",
+        "playlistTrack": "Stai per rimuovere {modelName} dalla playlist {parentModelName}.",
+        "savedTrack": "Stai per rimuovere {modelName} dai tuoi brani salvati.",
+        "favorite": "Stai per rimuovere {modelName} dai tuoi preferiti.",
+        "bookmark": "Stai per rimuovere {modelName} dai tuoi segnalibri.",
+        "post": "Stai per eliminare questo post.",
+        "comment": "Stai per eliminare questo commento.",
+        "community": "Stai per eliminare questa community.",
+        "account": "Stai per eliminare il tuo account.",
+        "library": "Stai per eliminare la tua libreria.",
+        "history": {
+          "search": "Stai per eliminare la tua cronologia delle ricerche.",
+          "activity": "Stai per eliminare la cronologia delle tue attività.",
+          "browser": "Stai per eliminare la cronologia del browser.",
+          "player": "Stai per eliminare la cronologia di riproduzione."
+        }
+      },
+      "also": {
+        "libraryModel": {
+          "artist": "Saranno rimossi anche gli album e i brani di quest’artista.",
+          "album": "Saranno rimossi anche tutti i brani di quest’album."
+        },
+        "playlist": "Saranno rimossi anche tutti i brani di questa playlist.",
+        "community": "Saranno cancellati anche tutti i post di questa community.",
+        "account": [
+          "Questo eliminerà anche i seguenti dati:",
+          "<strong>- libreria\n- suggeriti\n- playlist\n- preferiti\n- salvati\n- ascoltati\n- i tuoi post\n- sottoscrizioni\n- cronologia</strong>",
+          "Questi dati saranno conservati, ma il tuo nome utente non sarà mostrato:",
+          "<strong>- post creati\n- commenti creati\n- conversazioni con te\n- community create</strong>",
+          "E questi dati non saranno influenzati:",
+          "<strong>- brani salvate\n- immagini di sfondo\n- impostazioni</strong>"
+        ],
+        "library": [
+          "Questo eliminerà i seguenti dati:",
+          "<strong>- Artisti\n- Album\n- Brani\n- Suggerimenti</strong>"
+        ]
+      },
+      "undo": "Quest’azione non può essere annullata!",
+      "sure": "Procedere?"
+    }
+  },
+  "forms": {
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "passwordConfirmation": "Conferma password",
+      "passwordResetCode": "Codice di reset password",
+      "nickname": "Nome utente",
+      "title": "Titolo",
+      "description": "Descrizione",
+      "gender": "Genere",
+      "birthdate": "Data di nascita",
+      "country": "Nazione",
+      "city": "Città",
+      "status": "Stato",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "genders": {
+        "male": "Maschio",
+        "female": "Femmina",
+        "other": "Altro"
+      },
+      "legal": {
+        "header": "Sottoscrivo la {privacyPolicy} e i {termsAndConditions}",
+        "privacyPolicy": "Privacy Policy",
+        "termsAndConditions": "Termini e Condizioni d’uso"
+      },
+      "remember": "Ricordami",
+      "asCommunity": "Come community"
+    },
+    "extra": "Informazioni aggiuntive",
+    "errors": {
+      "notFound": "Profilo non trovato",
+      "notEmpty": {
+        "email": "L’email è vuota",
+        "password": "La password è vuota",
+        "passwordConfirmation": "La conferma password è vuota",
+        "passwordResetCode": "Il codice reset password è vuoto",
+        "nickname": "Il nome utente è vuoto",
+        "title": "Il titolo è vuoto",
+        "clientId": "Client ID è vuoto",
+        "clientSecret": "Client Secret è vuoto",
+        "legal": "Devi sottoscrivere la Privacy Policy e i Termini e Condizioni d’uso"
+      },
+      "invalid": {
+        "email": "L’email non è valida"
+      },
+      "taken": {
+        "email": "Indirizzo email già in uso",
+        "nickname": "Nome utente già in uso",
+        "title": "Titolo già in uso"
+      },
+      "tooShort": {
+        "password": "La password è troppo corta"
+      },
+      "tooLong": {
+        "nickname": "Il nome utente è troppo lungo"
+      },
+      "confirmation": {
+        "passwordConfirmation": "La password e la conferma non corrispondono"
+      },
+      "wrong": {
+        "password": "Password errata",
+        "passwordResetCode": "Codice reset password errato"
+      }
+    },
+    "confirm": {
+      "password": "Conferma la tua password:"
+    }
+  },
+  "notifications": {
+    "scrobbled": "Brano {trackFullTitle} segnato con scrobble",
+    "added": {
+      "queue": {
+        "track": "Brano {trackFullTitle} aggiunto alla coda",
+        "tracks": "{counter} aggiunto alla coda | {counter} aggiunte alla code"
+      },
+      "savedTracks": {
+        "track": "Brano {trackFullTitle} aggiunto ai brani salvati"
+      }
+    },
+    "updated": {
+      "profile": "Profilo aggiornato",
+      "post": "Post aggiornato",
+      "comment": "Il commento è stato aggiornato",
+      "playlist": "Playlist {playlistTitle} aggiornata",
+      "community": "Community {communityTitle} aggiornata"
+    },
+    "deleted": {
+      "libraryModel": {
+        "artist": "L'artista {modelName} è stato rimosso dalla tua libreria",
+        "album": "L'album {modelName} è stato rimosso dalla tua libreria",
+        "track": "Il brano {modelName} è stato rimosso dalla tua libreria"
+      },
+      "playlist": "Playlist {playlistTitle} rimossa",
+      "community": "Community {communityTitle} cancellata",
+      "account": "Il tuo account è stato eliminato",
+      "library": "La tua libreria è stata eliminata",
+      "history": {
+        "search": "La cronologia delle ricerche è stata eliminata",
+        "activity": "La cronologia delle attività è stata eliminata",
+        "browser": "La cronologia del browser è stata eliminata",
+        "player": "La cronologia di riproduzione è stata eliminata"
+      }
+    },
+    "copied": "Link copiato negli Appunti",
+    "cleared": {
+      "cache": "Cache svuotata",
+      "searchHistory": "Cronologia ricerche cancellata"
+    },
+    "restartToApply": "L'impostazione è stata salvata e sarà applicata al prossimo avvio dell'applicazione"
+  },
+  "counters": {
+    "nominative": {
+      "artists": "{count} artista | {count} artisti",
+      "albums": "{count} album",
+      "tracks": "{count} brano | {count} brani",
+      "videos": "{count} video",
+      "files": "{count} file",
+      "plays": "{count} riproduzione | {count} riproduzioni",
+      "followers": "{count} follower",
+      "following": "{count} following",
+      "members": "{count} membro | {count} membri",
+      "playlists": "{count} playlist"
+    },
+    "genitive": {
+      "artists": "{count} artista | {count} artisti",
+      "albums": "{count} album",
+      "tracks": "{count} brano | {count} brani",
+      "files": "{count} file",
+      "plays": "{count} ascolto | {count} ascolti",
+      "playlists": "{count} playlist"
+    },
+    "accusative": {
+      "artists": "{count} artista | {count} artisti",
+      "albums": "{count} album | {count} albumi",
+      "tracks": "{count} brano | {count} brani",
+      "files": "{count} file",
+      "playlists": "{count} playlist"
+    }
+  },
+  "select": {
+    "source": "Seleziona fonte:",
+    "type": "Seleziona tipo:",
+    "album": "Seleziona album:",
+    "group": "Seleziona gruppo album:",
+    "artist": "Seleziona artista:",
+    "track": "Seleziona brano:",
+    "country": "Seleziona nazione:",
+    "video": "Seleziona video:",
+    "lyrics": "Seleziona testi:"
+  },
+  "sources": {
+    "audio": "Audio",
+    "other": "Altro",
+    "albumTypes": {
+      "album": "Album",
+      "group": "Gruppo album",
+      "track": "Brano"
+    },
+    "albumsTypes": {
+      "album": "Album",
+      "single": "Singoli",
+      "ep": "EP",
+      "singleEp": "Singoli / EP",
+      "compilation": "Compilation",
+      "video": "Video",
+      "misc": "Miscellanei",
+      "appearance": "Apparizioni",
+      "live": "Live"
+    }
+  },
+  "player": {
+    "variants": "Varianti ({count})",
+    "audio": {
+      "bitrate": "{value} kbit/s",
+      "equalizer": {
+        "decibel": "{value} dB",
+        "hertz": "{value} Hz",
+        "kilohertz": "{value} kHz"
+      }
+    }
+  },
+  "settings": {
+    "tabs": {
+      "app": "App",
+      "profile": "Profilo",
+      "connections": "Connessioni"
+    },
+    "sections": {
+      "interface": "Interfaccia",
+      "theme": "Tema",
+      "window": "Finestra",
+      "tabs": "Schede",
+      "sidebar": "Barra laterale",
+      "video": "Video",
+      "data": "Dati",
+      "info": "Info",
+      "account": "Account",
+      "system": "Sistema",
+      "updates": "Aggiornamenti"
+    },
+    "options": {
+      "app": {
+        "interface": {
+          "language": "Lingua",
+          "timezone": "Fuso orario",
+          "infiniteScroll": "Scroll infinito",
+          "artistPopup": "Mostra informazioni sull’artista al passaggio del mouse",
+          "innerCounters": "Mostra ascoltatori su muffon",
+          "cachePages": "Salva le pagine nella cache",
+          "scale": "Scala"
+        },
+        "theme": {
+          "dark": "Modalità scura",
+          "system": "Tema di sistema",
+          "background": "Sfondo",
+          "transparency": "Trasparenza"
+        },
+        "window": {
+          "maximize": "Massimizza all’avvio",
+          "quit": "Esci quando la finestra è chiusa",
+          "showTrayIcon": "Mostra la tray icon"
+        },
+        "tabs": {
+          "newTabSwitch": "Vai a nuova scheda",
+          "closeOnQuit": "Chiudi schede all’uscita"
+        },
+        "search": {
+          "source": "Fonte",
+          "scope": "Tipologia",
+          "resultsFullSize": "Mostra interamente i risultati"
+        },
+        "player": {
+          "audioSources": "Sorgente audio",
+          "automatch": "Abbina audio al brano",
+          "bitrate": "Mostra bitrate audio",
+          "album": "Mostra album",
+          "equalizer": "Mostra l'equalizzatore",
+          "focusPlaying": "Mostra la traccia attuale",
+          "pauseOnVideoPlay": "Pausa quando il video è in riproduzione"
+        },
+        "queue": {
+          "autoplay": "Autoplay",
+          "clear": "Pulisci alla chiusura del player"
+        },
+        "video": {
+          "autoplay": "Autoplay",
+          "pauseOnAudioPlay": "Pausa quando l'audio è in riproduzione",
+          "openLinksInNewTab": "Apri i link in una nuova scheda"
+        },
+        "recommendations": {
+          "hideLibraryArtists": "Nascondi artisti della libreria",
+          "tracksCount": "con conteggio brani",
+          "hideListenedArtists": "Nascondi artisti già ascoltati",
+          "hideLibraryTracks": "Nascondi i brani della libreria",
+          "hideListenedTracks": "Nascondi i brani ascoltati"
+        },
+        "top": {
+          "country": "Paese predefinito"
+        },
+        "lyrics": {
+          "annotations": "Mostra annotazioni"
+        },
+        "history": {
+          "search": {
+            "delete": "Elimina cronologia delle ricerche"
+          },
+          "activity": {
+            "delete": "Elimina la cronologia delle attività"
+          },
+          "player": {
+            "delete": "Elimina la cronologia di riproduzione"
+          },
+          "browser": {
+            "delete": "Elimina la cronologia del browser"
+          }
+        },
+        "system": {
+          "cache": {
+            "enable": "Abilita cache",
+            "clear": "Svuota cache"
+          }
+        },
+        "updates": {
+          "check": "Controlla le nuove versioni",
+          "auto": "Abilita aggiornamento automatico",
+          "autoWarning": "Gli aggiornamenti automatici su Linux sono ancora in fase sperimentale e potrebbero contenere bug.\nDurante il processo di aggiornamento automatico, l'app si bloccherà temporaneamente.\nSi prega di non forzare la chiusura dell'applicazione; si chiuderà automaticamente una volta completato l'aggiornamento.\n\nPer dettagli e il monitoraggio di questo problema, visita [a link=issue]questo link[/a]."
+        }
+      },
+      "profile": {
+        "player": {
+          "playing": "Mostra brano attuale sulla pagina"
+        },
+        "data": {
+          "account": {
+            "delete": "Elimina account"
+          },
+          "library": {
+            "delete": "Elimina libreria"
+          }
+        }
+      },
+      "connections": {
+        "lastfm": {
+          "scrobbling": "Scrobbling",
+          "scrobbleNotifications": "Notifiche di scrobble",
+          "scrobblePercent": "Fai scroblle dopo"
+        },
+        "spotify": {
+          "link": {
+            "description": "Per collegare il tuo account Spotify, segui per favore [a link=guide]questa guida[/a]."
+          }
+        },
+        "discord": {
+          "richPresence": {
+            "header": "Abilita Rich Presence",
+            "client": "Prima di abilitare questa opzione assicutati che Discord sia in esecuzione.",
+            "buttons": {
+              "header": "Pulsanti",
+              "select": {
+                "first": "Seleziona primo:",
+                "second": "Seleziona secondo:"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "track": {
+    "source": "Via {source}"
+  },
+  "recommended": {
+    "header": "Suggeriti per te",
+    "based": "Basato su:"
+  },
+  "signup": {
+    "text": "Non hai un account?",
+    "link": "Registrati"
+  },
+  "login": {
+    "text": "Hai già un account?",
+    "link": "Accedi"
+  },
+  "passwordReset": {
+    "text": "Password dimenticata?",
+    "link": "Reset",
+    "code": {
+      "sent": "Codice di reset password inviato alla tua email"
+    },
+    "updated": {
+      "header": "La password è stata aggiornata",
+      "content": "Ora puoi tornare indietro e accedere"
+    }
+  },
+  "roles": {
+    "creator": "Creatore"
+  },
+  "relationships": {
+    "followed": "Ti segue",
+    "following": "Stai seguendo",
+    "follow": "Segui",
+    "unfollow": "Smetti di seguire"
+  },
+  "memberships": {
+    "joined": "Sei entrato in",
+    "join": "Entra",
+    "leave": "Lascia"
+  },
+  "message": {
+    "send": "Invia messaggio",
+    "sent": {
+      "header": "Messaggio inviato",
+      "content": "Vai alla conversazione"
+    }
+  },
+  "compatibility": {
+    "header": "La tua compatiblità con {profileNickname}",
+    "common": "Avete in comune:"
+  },
+  "recommendation": {
+    "similar": "Simile a {counter}:"
+  },
+  "import": {
+    "lastfm": {
+      "historyVisible": "Prima di importare, assicurati che la tua cronologia ascolti di Last.FM sia visibile."
+    },
+    "active": "Importazione {count} di {counter}...",
+    "success": {
+      "header": {
+        "files": "{counter} importato | {counter} importati",
+        "tracks": "{counter} importato | {counter} importati"
+      }
+    },
+    "error": {
+      "files": "{counter} non importato. Assicurati che il formato dei metadata sia valido:"
+    }
+  },
+  "save": {
+    "active": "Salvataggio {count} di {counter}...",
+    "success": {
+      "library": {
+        "artists": "{counter} aggiunto alla libreria | {counter} aggiunti alla libreria",
+        "albums": "{counter} aggiunto alla libreria | {counter} aggiunti alla libreria",
+        "tracks": "{counter} aggiunto alla libreria | {counter} aggiunti alla libreria"
+      },
+      "playlist": {
+        "artists": "{counter} aggiunto alla playlist | {counter} aggiunti alla playlist",
+        "albums": "{counter} aggiunto alla playlist | {counter} aggiunti alla playlist",
+        "tracks": "{counter} aggiunto alla playlist | {counter} aggiunti alla playlist"
+      },
+      "playlists": {
+        "playlists": "{counter} aggiunto alla playlist | {counter} aggiunti alla playlist"
+      },
+      "favorites": {
+        "tracks": "{counter} aggiunto ai preferiti | {counter} aggiunti ai preferiti"
+      }
+    },
+    "error": "{counter} non aggiunto:"
+  },
+  "delete": {
+    "active": "Rimozione di {count} di {counter}..."
+  },
+  "connections": {
+    "connect": "Connetti account",
+    "confirm": {
+      "token": "Sarà aperto il browser. Conferma la connessione e clicca di nuovo questo pulsante.",
+      "code": "Il tuo browser si aprirà. Conferma lì la connessione, copia il codice ricevuto e clicca nuovamente su questo pulsante."
+    },
+    "disconnect": "Disconnetti account"
+  },
+  "accounts": {
+    "premium": "Premium"
+  },
+  "noCollection": {
+    "header": {
+      "artists": "Nessun artista",
+      "albums": "Nessun album",
+      "groups": "Nessun gruppo album",
+      "tracks": "Nessun brano",
+      "similar": "Nessun simile",
+      "tags": "Nessun tag",
+      "posts": "Nessun post",
+      "feed": "Nessun post",
+      "conversations": "Nessuna conversazione",
+      "messages": "Nessun messagggio",
+      "followers": "Nessun follower",
+      "following": "Nessun seguito",
+      "recommendations": "Nessun suggerimento",
+      "playlists": "Nessuna playlist",
+      "communities": "Nessuna community",
+      "members": "Nessun membro",
+      "videos": "Nessun video",
+      "videoChannels": "Nessun canale video",
+      "videoMixes": "Nessun mix video",
+      "videoPlaylists": "Nessuna playlist di video",
+      "listeners": "Nessun ascoltatore",
+      "images": "Nessuna immagine",
+      "events": "Nessun evento",
+      "profiles": "Nessun profili",
+      "shows": "Nessuno show"
+    },
+    "content": "Sembra che qui non ci sia alcunché"
+  },
+  "deleted": {
+    "artist": "Artista rimosso",
+    "album": "Album rimosso",
+    "track": "Brano rimosso",
+    "recommendation": "Suggerimento rimosso",
+    "playlist": "Playlist rimossa",
+    "post": "Post rimosso",
+    "comment": "Il commento è stato eliminato",
+    "video": "Video rimosso",
+    "videoChannel": "Il canale video è stato eliminato",
+    "videoPlaylist": "La playlist video è stata eliminata"
+  },
+  "messages": {
+    "welcome": "Benvenuto, {profileNickname}"
+  },
+  "profile": {
+    "wasOnline": "Era online"
+  },
+  "feed": {
+    "global": "Feed globale"
+  },
+  "about": {
+    "license": "Licenza {license}",
+    "homepage": "Pagina principale",
+    "contact": "Contatta"
+  },
+  "private": {
+    "playlist": "Privata",
+    "profile": "Privato"
+  },
+  "donate": {
+    "header": "Dona",
+    "content": [
+      "muffon è un progetto no-profit privo di pubblicità e di funzionalità o contenuti a pagamento.",
+      "Senza i fondi necessari allo sviluppo e alla manutenzione dell’infrastruttura, muffon non potrebbe affatto esistere.",
+      "Questo progetto ha richiesto tempo ed energie, e sarebbe fantastico avere qualcosina in cambio.",
+      "Per questo motivo, ti chiedo un piccolo contributo per il futuro di muffon.",
+      "<strong>Vorresti effettuare una donazione?</strong>"
+    ],
+    "actions": {
+      "decline": "No, grazie",
+      "later": "Forse più tardi",
+      "accept": "Sí, certamente!"
+    }
+  },
+  "lists": {
+    "simple": "Lista semplice",
+    "table": "Tabella",
+    "extended": "Lista dettagliata"
+  },
+  "orders": {
+    "createdDesc": "Più nuovo",
+    "createdAsc": "Più vecchio",
+    "updatedDesc": "Aggiornato di recente",
+    "updatedAsc": "Aggiornato molto tempo fa",
+    "artistsCountDesc": "Più artisti",
+    "artistsCountAsc": "Meno artisti",
+    "albumsCountDesc": "Più album",
+    "albumsCountAsc": "Meno album",
+    "tracksCountDesc": "Più brani",
+    "tracksCountAsc": "Meno brani",
+    "followersCountDesc": "Più follower",
+    "followersCountAsc": "Meno follower",
+    "joinedDesc": "Aggiunti di recente",
+    "joinedAsc": "Aggiunti molto tempo fa",
+    "membersCountDesc": "Più persone",
+    "membersCountAsc": "Meno persone"
+  },
+  "deletedModel": {
+    "profile": "Profilo eliminato"
+  },
+  "events": {
+    "created": {
+      "profile": "Profilo creato",
+      "bookmarkAlbum": "L'album {modelName} è stato aggiunto ai segnalibri",
+      "bookmarkArtist": "L'artista {modelName} è stato aggiunto ai segnalibri",
+      "bookmarkTrack": "Il brano {modelName} è stato aggiunto ai segnalibri",
+      "bookmarkVideo": "Il video {modelName} è stato aggiunto ai segnalibri",
+      "bookmarkVideoChannel": "Il canale video {modelName} è stato aggiunto ai segnalibri",
+      "bookmarkVideoPlaylist": "La playlist video {modelName} è stata aggiunta ai segnalibri",
+      "favoriteAlbum": "L'album {modelName} è stato aggiunto ai preferiti",
+      "favoriteArtist": "L'artista {modelName} è stato aggiunto ai preferiti",
+      "favoriteTrack": "Il brano {modelName} è stato aggiunto ai preferiti",
+      "favoriteVideo": "Il video {modelName} è stato aggiunto ai preferiti",
+      "libraryAlbum": "L'album {modelName} è stato aggiunto alla libreria",
+      "libraryArtist": "L'artista {modelName} è stato aggiunto alla libreria",
+      "libraryTrack": "Il brano {modelName} è stato aggiunto alla libreria",
+      "listenedAlbum": "L'album {modelName} è stato aggiunto ai ascoltati",
+      "listenedArtist": "L'artista {modelName} è stato aggiunto ai ascoltati",
+      "listenedTrack": "Il brano {modelName} è stato aggiunto ai ascoltati",
+      "watchedVideo": "Il video {modelName} è stato aggiunto ai guardati",
+      "playlistTrack": "Il brano {modelName} è stato aggiunto alla playlist {playlistTitle}",
+      "community": "La community {modelName} è stata creata",
+      "relationship": "Hai iniziato a seguire {modelName}",
+      "post": "Il post {modelName} è stato creato",
+      "postComment": "Commento {modelName} creato",
+      "playlist": "La playlist {modelName} è stata creata",
+      "conversation": "Hai avviato una conversazione con {modelName}",
+      "membership": "Ti sei unito alla community {modelName}"
+    },
+    "updated": {
+      "profile": "Il profilo è stato aggiornato",
+      "community": "La community {modelName} è stata aggiornata",
+      "post": "Il post {modelName} è stato aggiornato",
+      "postComment": "Commento {modelName} aggiornato",
+      "playlist": "La playlist {modelName} è stata aggiornata"
+    },
+    "deleted": {
+      "bookmarkAlbum": "L'album {modelName} è stato rimosso dai segnalibri",
+      "bookmarkArtist": "L'artista {modelName} è stato rimosso dai segnalibri",
+      "bookmarkTrack": "Il brano {modelName} è stato rimosso dai segnalibri",
+      "bookmarkVideo": "Il video {modelName} è stato rimosso dai segnalibri",
+      "bookmarkVideoChannel": "Il canale video {modelName} è stato rimosso dai segnalibri",
+      "bookmarkVideoPlaylist": "La playlist video {modelName} è stata rimossa dai segnalibri",
+      "favoriteAlbum": "L'album {modelName} è stato rimosso dai preferiti",
+      "favoriteArtist": "L'artista {modelName} è stato rimosso dai preferiti",
+      "favoriteTrack": "Il brano {modelName} è stato rimosso dai preferiti",
+      "favoriteVideo": "Il video {modelName} è stato rimosso dai preferiti",
+      "libraryAlbum": "L'album {modelName} è stato rimosso dalla libreria",
+      "libraryArtist": "L'artista {modelName} è stato rimosso dalla libreria",
+      "libraryTrack": "Il brano {modelName} è stato rimosso dalla libreria",
+      "listenedAlbum": "L'albulm {modelName} è stato rimosso dai ascoltati",
+      "listenedArtist": "L'artista {modelName} è stato rimosso dai ascoltati",
+      "listenedTrack": "Il brano {modelName} è stato rimosso dai ascoltati",
+      "watchedVideo": "Il video {modelName} è stato rimosso dai guardati",
+      "playlistTrack": "Il brano {modelName} è stato rimosso dalla playlist {playlistTitle}",
+      "community": "La community {modelName} è stata eliminata",
+      "recommendationArtist": "L'artista {modelName} è stato rimosso dai raccomandati",
+      "recommendationTrack": "Brano {modelName} eliminato dai suggeriti",
+      "relationship": "Hai smesso di seguire {modelName}",
+      "post": "Il post {modelName} è stato eliminato",
+      "postComment": "Commento {modelName} eliminato",
+      "playlist": "La playlist {modelName} è stata eliminata",
+      "membership": "Hai lasciato la community {modelName}"
+    }
+  },
+  "created": {
+    "profile": "Su muffon dal",
+    "library": "Nella libreria da",
+    "community": "Creata"
+  },
+  "filter": {
+    "include": {
+      "artists": "Con artisti",
+      "tags": "Con tag"
+    },
+    "exclude": {
+      "artists": "Senza artisti",
+      "tags": "Senza tag"
+    }
+  },
+  "keyboardShortcuts": {
+    "header": "Scorciatoie da tastiera",
+    "search": "Mostra pannello di ricerca",
+    "audioBackward": "Manda avanti l'audio",
+    "audioForward": "Manda indietro l'audio",
+    "radioNextTrack": "Prossima traccia radio"
+  },
+  "online": "Online",
+  "error": "Errore",
+  "more": "Altro...",
+  "loading": "Caricamento...",
+  "warning": "Avviso"
+}

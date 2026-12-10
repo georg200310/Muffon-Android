@@ -1,0 +1,13 @@
+{
+  "show": "Anzeigen",
+  "hide": "Verstecken",
+  "about": "Über",
+  "quit": "Beenden",
+  "update": {
+    "message": "Eine neue Version ist verfügbar",
+    "buttons": {
+      "download": "Herunterladen",
+      "close": "Schließen"
+    }
+  }
+}

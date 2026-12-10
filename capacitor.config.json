@@ -1,0 +1,11 @@
+{
+  "appId": "net.muffon.android",
+  "appName": "Muffon",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

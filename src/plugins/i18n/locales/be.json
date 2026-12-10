@@ -1,0 +1,961 @@
+{
+  "navigation": {
+    "home": "Дамашняя старонка",
+    "artists": "Выканаўцы",
+    "artist": "Выканаўца",
+    "albums": "Альбомы",
+    "albumGroups": "Групы альбомаў",
+    "tracks": "Кампазіцыі",
+    "tags": "Меткі",
+    "tag": "Метка",
+    "similar": "Падобныя",
+    "images": "Выявы",
+    "lyrics": "Тэксты",
+    "videos": "Відэа",
+    "videoChannels": "Каналы відэа",
+    "videoMixes": "Складанкі відэа",
+    "videoPlaylists": "Спісы відэа",
+    "top": "Папулярнае",
+    "topCollection": {
+      "artists": "Папулярныя выканаўцы",
+      "albums": "Папулярныя альбомы",
+      "tracks": "Папулярныя кампазіцыі",
+      "tags": "Папулярныя меткі"
+    },
+    "releases": "Рэлізы",
+    "releasesCollection": {
+      "new": "Новыя рэлізы",
+      "upcoming": "Чаканыя рэлізы"
+    },
+    "new": "Новыя",
+    "upcoming": "Чаканыя",
+    "radio": "Радыё",
+    "multitag": "Пошук па метках",
+    "profiles": "Профілі",
+    "feed": "Стужка",
+    "posts": "Публікацыі",
+    "conversations": "Перапіскі",
+    "library": "Бібліятэка",
+    "recommendations": "Рэкамендацыі",
+    "recommendationsCollection": {
+      "artists": "Рэкамендаваныя выканаўцы",
+      "tracks": "Рэкамендаваныя кампазіцыі"
+    },
+    "savedTracks": "Захаваныя кампазіцыі",
+    "playlists": "Спісы",
+    "favorites": "Абранае",
+    "bookmarks": "Закладкі",
+    "bookmarksCollection": {
+      "artists": "Закладкі выканаўцаў",
+      "albums": "Закладкі альбомаў",
+      "tracks": "Закладкі кампазіцый",
+      "videos": "Закладкі відэа",
+      "videoChannels": "Закладкі каналаў відэа",
+      "videoPlaylists": "Закладкі спісаў відэа"
+    },
+    "communities": "Суполкі",
+    "history": "Гісторыя",
+    "historyCollection": {
+      "activity": "Гісторыя актыўнасці",
+      "player": "Гісторыя прайгравальніка",
+      "browser": "Гісторыя браўзера"
+    },
+    "activity": "Актыўнасць",
+    "player": "Прайгравальнік",
+    "browser": "Браўзер",
+    "settings": "Налады",
+    "model": {
+      "artists": "Выканаўцы {modelName}",
+      "albums": "Альбомы {modelName}",
+      "tracks": "Кампазіцыі {modelName}",
+      "tags": "Меткі {modelName}",
+      "similar": "Падобныя да {modelName}",
+      "images": "Выявы {modelName}",
+      "lyrics": "Тэкст {modelName}",
+      "videos": "Відэа {modelName}",
+      "posts": "Публікацыі {modelName}",
+      "library": "Бібліятэка {modelName}",
+      "playlists": "Спісы {modelName}",
+      "favorites": "Абранае {modelName}",
+      "favoritesCollection": {
+        "artists": "Абраныя выканаўцы {modelName}",
+        "albums": "Абраныя альбомы {modelName}",
+        "tracks": "Абраныя кампазіцыі {modelName}",
+        "videos": "Абраныя відэа {modelName}"
+      },
+      "communities": "Суполкі {modelName}",
+      "shows": "Выступы {modelName}"
+    },
+    "search": "Пошук",
+    "queue": "Чарга",
+    "whatsNew": "Што новага",
+    "listenedRecently": "Нядаўна праслуханыя",
+    "shows": "Выступы",
+    "listeningNow": "Слухае зараз",
+    "help": "Дапамога"
+  },
+  "errors": {
+    "badRequest": {
+      "header": "Няверны запыт",
+      "content": "Калі ласка, зрабіце запыт з правільнымі дадзенымі"
+    },
+    "forbidden": {
+      "header": "Забаронена",
+      "content": "У Вас няма правоў для ажыццяўлення дадзенага дзеяння"
+    },
+    "notFound": {
+      "header": "Нічего не знойдзена",
+      "content": "Калі ласка, паспрабуйце пашукаць што-небудзь іншае"
+    },
+    "internalServer": {
+      "header": "Памылка сервера",
+      "content": "Калі ласка, звяжыцеся з намі для інфармацыі"
+    },
+    "badGateway": {
+      "header": "Памылка аддаленага сервера",
+      "content": "Калі ласка, паўтарыце спробу крыху пазней"
+    },
+    "gatewayTimeout": {
+      "header": "Час чакання скончыўся",
+      "content": "Калі ласка, паўтарыце спробу крыху пазней"
+    },
+    "connection": {
+      "header": "Няма злучэння",
+      "content": "Калі ласка, паўтарыце спробу крыху пазней"
+    },
+    "client": {
+      "header": "Памылка кліента",
+      "content": "Калі ласка, звяжыцеся з намі для інфармацыі"
+    }
+  },
+  "actions": {
+    "login": "Увайсці",
+    "logout": "Выйсці",
+    "signup": "Зарэгістравацца",
+    "add": "Дадаць",
+    "create": "Стварыць",
+    "edit": "Змяніць",
+    "save": "Захаваць",
+    "cancel": "Адмена",
+    "delete": "Выдаліць",
+    "clear": "Ачысціць",
+    "retry": "Паўтарыць",
+    "post": "Апублікаваць",
+    "send": "Даслаць",
+    "next": "Далей",
+    "upload": "Загрузіць",
+    "back": "Назад",
+    "sendCode": "Адправіць код",
+    "share": "Падзяліцца",
+    "search": "Шукаць",
+    "filter": "Адфільтраваць",
+    "confirm": "Пацвердзіць",
+    "import": "Загрузіць",
+    "close": "Закрыць",
+    "openLink": "Адкрыць спасылку",
+    "play": "Прайграць",
+    "shuffle": "Перамяшаць",
+    "loop": "Зацыкліць",
+    "reset": "Скінуць",
+    "addFrom": {
+      "search": "З пошуку",
+      "library": "З бібліятэкі"
+    },
+    "importFrom": {
+      "drive": "З дыска",
+      "account": "З уліковага запісу"
+    },
+    "searchIn": {
+      "source": "Шукаць у крыніцы",
+      "sources": "Шукаць у крыніцах"
+    },
+    "searchFor": {
+      "video": "Шукаць відэа",
+      "lyrics": "Шукаць тэкст"
+    },
+    "importFromAccount": {
+      "lastfm": "Загрузіць з Last.FM",
+      "spotify": "Загрузіць з Spotify"
+    },
+    "selectModel": {
+      "folder": "Выбраць тэчку"
+    },
+    "createModel": {
+      "playlist": "Стварыць спіс",
+      "community": "Стварыць суполку",
+      "post": "Стварыць публікацыю"
+    },
+    "addModel": {
+      "comment": "Дадаць каментар"
+    },
+    "addTo": {
+      "library": "Дадаць у бібліятэку",
+      "playlist": "Дадаць у спіс",
+      "favorites": "Дадаць у абранае",
+      "bookmarks": "Дадаць у закладкі",
+      "listened": "Дадаць у праслуханае",
+      "watched": "Дадаць у прагледжанае",
+      "queue": "Дадаць у чаргу",
+      "savedTracks": "Дадаць у захаваныя кампазіцыі"
+    },
+    "goTo": {
+      "video": "Перайсці на старонку відэа",
+      "library": "Перайсці на старонку бібліятэкі",
+      "page": "Перайсці на старонку"
+    },
+    "deleteFrom": {
+      "favorites": "Выдаліць з абранага",
+      "bookmarks": "Выдаліць з закладак",
+      "listened": "Выдаліць з праслуханага",
+      "watched": "Выдаліць з прагледжанага"
+    },
+    "externalLink": {
+      "open": "Адкрыць знешнюю спасылку",
+      "original": "Зыходная",
+      "streaming": "Для праслухоўвання"
+    }
+  },
+  "links": {
+    "playlists": "Усе спісы",
+    "communities": "Усе суполкі"
+  },
+  "inputs": {
+    "search": "Пошук...",
+    "content": "Напішыце што-небудзь..."
+  },
+  "modals": {
+    "delete": {
+      "header": {
+        "libraryModel": {
+          "artist": "Выдаліць выканаўца з бібліятэкі",
+          "album": "Выдаліць альбом з бібліятэкі",
+          "track": "Выдаліць кампазіцыю з бібліятэкі"
+        },
+        "recommendationModel": {
+          "artist": "Выдаліць выканаўцу з рэкамендацый",
+          "track": "Выдаліць кампазіцыю з рэкамендацый"
+        },
+        "playlist": "Выдаліць спіс",
+        "playlistTrack": "Выдаліць кампазіцыю са спісу",
+        "savedTrack": "Выдаліць кампазіцыю з захаваных кампазіцый",
+        "favorite": {
+          "artist": "Выдаліць выканаўца з абранага",
+          "album": "Выдаліць альбом з абранага",
+          "track": "Выдаліць кампазіцыю з абранага",
+          "video": "Выдаліць відэа з абранага"
+        },
+        "bookmark": {
+          "artist": "Выдаліць выканаўца з закладак",
+          "album": "Выдаліць альбом з закладак",
+          "track": "Выдаліць кампазіцыю з закладак",
+          "video": "Выдаліць відэа з закладак",
+          "videoChannel": "Выдаліць канал відэа з закладак",
+          "videoPlaylist": "Выдаліць спіс відэа з закладак"
+        },
+        "post": "Выдаліць публікацыю",
+        "comment": "Выдаліць каментар",
+        "community": "Выдаліць суполку",
+        "account": "Выдаліць уліковы запіс",
+        "library": "Выдаліць бібліятэку",
+        "history": {
+          "search": "Выдаліць гісторыю пошуку",
+          "activity": "Выдаліць гісторыю актыўнасці",
+          "browser": "Выдаліць гісторыю браўзера",
+          "player": "Выдаліць гісторыю прайгравальніка"
+        }
+      },
+      "going": {
+        "libraryModel": "Вы збіраецеся выдаліць {modelName} са сваёй бібліятэкі.",
+        "recommendationModel": "Вы збіраецеся выдаліць {modelName} са сваіх рэкамендацый.",
+        "playlist": "Вы збіраецеся выдаліць {modelName} са сваіх спісаў.",
+        "playlistTrack": "Вы збіраецеся выдаліць {modelName} са спісу {parentModelName}.",
+        "savedTrack": "Вы збіраецеся выдаліць {modelName} са сваіх захаваных кампазіцый.",
+        "favorite": "Вы збіраецеся выдаліць {modelName} са свайго абранага.",
+        "bookmark": "Вы збіраецеся выдаліць {modelName} са сваіх закладак.",
+        "post": "Вы збіраецеся выдаліць дадзеную публікацыю.",
+        "comment": "Вы збіраецеся выдаліць дадзены каментар.",
+        "community": "Вы збіраецеся выдаліць дадзеную суполку.",
+        "account": "Вы збіраецеся выдаліць Ваш уліковы запіс.",
+        "library": "Вы збіраецеся выдаліць Вашу бібліятэку.",
+        "history": {
+          "search": "Вы збіраецеся выдаліць Вашу гісторыю пошуку.",
+          "activity": "Вы збіраецеся выдаліць Вашу гісторыю актыўнасці.",
+          "browser": "Вы збіраецеся выдаліць Вашу гісторыю браўзера.",
+          "player": "Вы збіраецеся выдаліць Вашу гісторыю прайгравальніка."
+        }
+      },
+      "also": {
+        "libraryModel": {
+          "artist": "Таксама выдаляцца ўсе альбомы і кампазіцыі дадзенага выканаўцы.",
+          "album": "Таксама выдаляцца ўсе кампазіцыі дадзенага альбома."
+        },
+        "playlist": "Таксама выдаляцца ўсе кампазіцыі з дадзенага спісу.",
+        "community": "Таксама выдаляцца ўсе публікацыі з дадзенай суполкі.",
+        "account": [
+          "Таксама выдаляцца наступныя Вашы дадзеныя:",
+          "<strong>- бібліятэка\n- рэкамендацыі\n- спісы\n- абранае\n- закладкі\n- праслуханае\n- публікацыі з Вашай старонкі\n- падпіскі\n- гісторыя</strong>",
+          "Гэтыя дадзеныя застануцца, але Ваш нік адлюстроўвацца ня будзе:",
+          "<strong>- створаныя публікацыі\n- створаныя каментары\n- перапіскі з Вамі\n- створаныя суполкі</strong>",
+          "А гэтыя дадзеныя застануцца бяз зменаў:",
+          "<strong>- захаваныя кампазіцыі\n- фонавыя выявы\n- налады</strong>"
+        ],
+        "library": [
+          "Выдаляцца наступныя Вашы дадзеныя:",
+          "<strong>- выканаўцы\n- альбомы\n- кампазіцыі\n- рэкамендацыі</strong>"
+        ]
+      },
+      "undo": "Вы не зможаце адмяніць гэтае дзеянне!",
+      "sure": "Вы ўпэўнены?"
+    }
+  },
+  "forms": {
+    "fields": {
+      "email": "Электронная пошта",
+      "password": "Пароль",
+      "passwordConfirmation": "Пацверджанне пароля",
+      "passwordResetCode": "Код для скіду пароля",
+      "nickname": "Нік",
+      "title": "Назва",
+      "description": "Апісанне",
+      "gender": "Пол",
+      "birthdate": "Дата нараджэння",
+      "country": "Краіна",
+      "city": "Горад",
+      "status": "Статус",
+      "clientId": "Client ID",
+      "clientSecret": "Client secret",
+      "genders": {
+        "male": "Мужчынскі",
+        "female": "Жаночы",
+        "other": "Іншы"
+      },
+      "legal": {
+        "header": "Я згодны з {privacyPolicy} і {termsAndConditions}",
+        "privacyPolicy": "Палітыкай Канфідэнцыяльнасці",
+        "termsAndConditions": "Ўмовамі Выкарыстання"
+      },
+      "remember": "Запомніць мяне",
+      "asCommunity": "Ад імя суполкі"
+    },
+    "extra": "Дадатковая інфармацыя",
+    "errors": {
+      "notFound": "Профіль ня знойдзены",
+      "notEmpty": {
+        "email": "Электронная пошта пустая",
+        "password": "Пароль пусты",
+        "passwordConfirmation": "Пацверджанне пароля пустое",
+        "passwordResetCode": "Код для скіду пароля пусты",
+        "nickname": "Нік пусты",
+        "title": "Назва пустая",
+        "clientId": "Client ID пусты",
+        "clientSecret": "Client secret пусты",
+        "legal": "Вы павінны згадзіцца с Палітыкай Канфідэнцыяльнасці і Ўмовамі Выкарыстання"
+      },
+      "invalid": {
+        "email": "Няверны адрас электроннай пошты"
+      },
+      "taken": {
+        "email": "Адрас электроннай пошты заняты",
+        "nickname": "Нік заняты",
+        "title": "Назва занятая"
+      },
+      "tooShort": {
+        "password": "Пароль занадта кароткі"
+      },
+      "tooLong": {
+        "nickname": "Нік занадта доўгі"
+      },
+      "confirmation": {
+        "passwordConfirmation": "Пароль і яго пацверджанне не супадаюць"
+      },
+      "wrong": {
+        "password": "Няправільны пароль",
+        "passwordResetCode": "Няправільны код для скіду пароля"
+      }
+    },
+    "confirm": {
+      "password": "Калі ласка, пацвердзіце Ваш пароль:"
+    }
+  },
+  "notifications": {
+    "scrobbled": "Кампазіцыя {trackFullTitle} была заскроблена",
+    "added": {
+      "queue": {
+        "track": "Кампазіцыя {trackFullTitle} была дададзена ў чаргу",
+        "tracks": "{counter} было дададзена ў чаргу | {counter} была дададзена ў чаргу | {counter} было дададзена ў чаргу"
+      },
+      "savedTracks": {
+        "track": "Кампазіцыя {trackFullTitle} была дададзена ў захаваныя кампазіцыі"
+      }
+    },
+    "updated": {
+      "profile": "Профіль быў абноўлены",
+      "post": "Публікацыя была абноўлена",
+      "comment": "Каментар быў абноўлены",
+      "playlist": "Спіс {playlistTitle} быў абноўлены",
+      "community": "Суполка {communityTitle} была абноўлена"
+    },
+    "deleted": {
+      "libraryModel": {
+        "artist": "Выканаўца {modelName} быў выдалены з Вашай бібліятэкі",
+        "album": "Альбом {modelName} быў выдалены з Вашай бібліятэкі",
+        "track": "Кампазіцыя {modelName} была выдалена з Вашай бібліятэкі"
+      },
+      "playlist": "Спіс {playlistTitle} быў выдалены",
+      "community": "Суполка {communityTitle} была выдалена",
+      "account": "Ваш уліковы запіс быў выдалены",
+      "library": "Ваша бібліятэка была выдалена",
+      "history": {
+        "search": "Гісторыя пошуку была выдалена",
+        "activity": "Гісторыя актыўнасці была выдалена",
+        "browser": "Гісторыя браўзера была выдалена",
+        "player": "Гісторыя прайгравальніка была выдалена"
+      }
+    },
+    "copied": "Спасылка скапіравана ў буфер абмену",
+    "cleared": {
+      "cache": "Кэш быў ачышчаны",
+      "searchHistory": "Гісторыя пошуку была ачышчана"
+    },
+    "restartToApply": "Налада была захавана і будзе ўжыта пры наступным запуску пракладання"
+  },
+  "counters": {
+    "nominative": {
+      "artists": "{count} выканаўцаў | {count} выканаўца | {count} выканаўцы",
+      "albums": "{count} альбомаў | {count} альбом | {count} альбомы",
+      "tracks": "{count} кампазіцый | {count} кампазіцыя | {count} кампазіцыі",
+      "videos": "{count} відэа",
+      "files": "{count} файлаў | {count} файл | {count} файлы",
+      "plays": "{count} прайграванняў | {count} прайграванне | {count} прайграванні",
+      "followers": "{count} падпісчыкаў | {count} падпісчык | {count} падпісчыкі",
+      "following": "{count} падпісак | {count} падпіска | {count} падпіскі",
+      "members": "{count} удзельнікаў | {count} удзельнік | {count} удзельнікі",
+      "playlists": "{count} спісаў | {count} спіс | {count} спісы"
+    },
+    "genitive": {
+      "artists": "{count} выканаўцаў | {count} выканаўцы",
+      "albums": "{count} альбомаў | {count} альбома",
+      "tracks": "{count} кампазіцый | {count} кампазіцыі",
+      "files": "{count} файлаў | {count} файла",
+      "plays": "{count} прайграванняў | {count} прайгравання",
+      "playlists": "{count} спісаў | {count} спісу"
+    },
+    "accusative": {
+      "artists": "{count} выканаўцаў | {count} выканаўца | {count} выканаўцаў",
+      "albums": "{count} альбомаў | {count} альбом | {count} альбомы",
+      "tracks": "{count} кампазіцый | {count} кампазіцыю | {count} кампазіцыі",
+      "files": "{count} файлаў | {count} файл | {count} файлы",
+      "playlists": "{count} спісаў | {count} спіс | {count} спісы"
+    }
+  },
+  "select": {
+    "source": "Выбраць крыніцу:",
+    "type": "Выбраць тып:",
+    "album": "Выбраць альбом:",
+    "group": "Выбраць групу альбомаў:",
+    "artist": "Выбраць выканаўцу:",
+    "track": "Выбраць кампазіцыю:",
+    "country": "Выбраць краіну:",
+    "video": "Выбраць відэа:",
+    "lyrics": "Выбраць тэкст:"
+  },
+  "sources": {
+    "audio": "Аудыё",
+    "other": "Іншыя",
+    "albumTypes": {
+      "album": "Альбом",
+      "group": "Група альбомаў",
+      "track": "Кампазіцыя"
+    },
+    "albumsTypes": {
+      "album": "Альбомы",
+      "single": "Сінглы",
+      "ep": "EP",
+      "singleEp": "Сінглы / EP",
+      "compilation": "Складанкі",
+      "video": "Відэа",
+      "misc": "Рознае",
+      "appearance": "З удзелам",
+      "live": "Жывыя выступы"
+    }
+  },
+  "player": {
+    "variants": "Варыянты ({count})",
+    "audio": {
+      "bitrate": "{value} кбіт/с",
+      "equalizer": {
+        "decibel": "{value} дБ",
+        "hertz": "{value} Гц",
+        "kilohertz": "{value} кГц"
+      }
+    }
+  },
+  "settings": {
+    "tabs": {
+      "app": "Прыкладанне",
+      "profile": "Профіль",
+      "connections": "Падключэнні"
+    },
+    "sections": {
+      "interface": "Інтэрфэйс",
+      "theme": "Тэма",
+      "window": "Акно",
+      "tabs": "Укладкі",
+      "sidebar": "Бакавая панэль",
+      "video": "Відэа",
+      "data": "Дадзеныя",
+      "info": "Інфармацыя",
+      "account": "Уліковы запіс",
+      "system": "Сістэмныя",
+      "updates": "Абнаўленні"
+    },
+    "options": {
+      "app": {
+        "interface": {
+          "language": "Мова",
+          "timezone": "Гадзінны пояс",
+          "infiniteScroll": "Бясконцая пракрутка",
+          "artistPopup": "Паказаваць інфармацыю аб выканаўцы пры навядзенні на спасылку",
+          "innerCounters": "Паказываць лічыльнікі слухачоў muffon",
+          "cachePages": "Кэшаваць старонкі",
+          "scale": "Маштаб"
+        },
+        "theme": {
+          "dark": "Цёмны рэжым",
+          "system": "Сістэмная тэма",
+          "background": "Фон",
+          "transparency": "Празрыстасць"
+        },
+        "window": {
+          "maximize": "Разгортваць на ўвесь экран пры запуску",
+          "quit": "Выйсці пры закрыцці",
+          "showTrayIcon": "Паказваць іконку на сістэмнай панелі"
+        },
+        "tabs": {
+          "newTabSwitch": "Пераключацца на новую ўкладку",
+          "closeOnQuit": "Закрываць укладкі пры выхадзе"
+        },
+        "search": {
+          "source": "Крыніца",
+          "scope": "Вобласць пошуку",
+          "resultsFullSize": "Паказваць рэзультаты ў поўным памеры"
+        },
+        "player": {
+          "audioSources": "Крыніцы аудыё (па прыярытэце)",
+          "automatch": "Падбіраць прыдатнае аўдыё да кампазіцыі",
+          "bitrate": "Паказваць бітрэйт аудыё",
+          "album": "Паказваць альбом",
+          "equalizer": "Паказваць эквалайзер",
+          "focusPlaying": "Фокус на бягучай кампазіцыі",
+          "pauseOnVideoPlay": "Прыпыняць пры прайграванні відэа"
+        },
+        "queue": {
+          "autoplay": "Аўтапрайграванне",
+          "clear": "Ачышчаць пры зыкрыцці прайгравальніка"
+        },
+        "video": {
+          "autoplay": "Аўтапрайграванне",
+          "pauseOnAudioPlay": "Прыпыняць пры прайграванні аудыё",
+          "openLinksInNewTab": "Адкрываць спасылкі у новай укладцы",
+          "focusPlaying": "Фокус на бягучым відэа"
+        },
+        "recommendations": {
+          "hideLibraryArtists": "Схоўваць выканаўцаў з бібліятэкі",
+          "tracksCount": "з колькасцю кампазіцый",
+          "hideListenedArtists": "Схоўваць праслуханых выканаўцаў",
+          "hideLibraryTracks": "Схоўваць кампазіцыі з бібліятэкі",
+          "hideListenedTracks": "Схоўваць праслуханыя кампазіцыі"
+        },
+        "top": {
+          "country": "Краіна па змоўчванні"
+        },
+        "lyrics": {
+          "annotations": "Паказваць анатацыі"
+        },
+        "history": {
+          "search": {
+            "delete": "Выдаліць гісторыю пошуку"
+          },
+          "activity": {
+            "save": "Захоўваць гісторыю актыўнасці",
+            "delete": "Выдаліць гісторыю актыўнасці"
+          },
+          "player": {
+            "save": "Захоўваць гісторыю прайгравальніка",
+            "delete": "Выдаліць гісторыю прайгравальніка"
+          },
+          "browser": {
+            "save": "Захоўваць гісторыю браўзера",
+            "delete": "Выдаліць гісторыю браўзера"
+          }
+        },
+        "system": {
+          "cache": {
+            "enable": "Уключыць кэш",
+            "clear": "Ачысціць кэш"
+          }
+        },
+        "updates": {
+          "check": "Правяраць новыя версіі",
+          "auto": "Уключыць аўтаабнаўленне",
+          "autoWarning": "Аўтаабнаўленне на Linux усё яшчэ знаходзіцца у эксперыментальнай стадыі и можа змяшчаць памылкі.\nУ працэсе аўтаабнаўлення прыкладанне можа часова завіснуць.\nКалі ласка, не зачыняйце прыкладанне прымусова; яно зачыніцца аўтаматычна як толькі абнаўленне скончыцца.\n\nКаб даведацца аб падрабязнасцях і быць у курсе вырашэння гэтай праблемы, перайдзіце па [a link=issue]гэтай спасылцы[/a]."
+        }
+      },
+      "profile": {
+        "player": {
+          "playing": "Паказваць бягучую кампазіцыю на старонцы"
+        },
+        "data": {
+          "account": {
+            "delete": "Выдаліць уліковы запіс"
+          },
+          "library": {
+            "delete": "Выдаліць бібліятэку"
+          }
+        }
+      },
+      "connections": {
+        "lastfm": {
+          "scrobbling": "Скроблінг",
+          "scrobbleNotifications": "Апавяшченні аб скроблах",
+          "scrobblePercent": "Скробліць пасля"
+        },
+        "spotify": {
+          "link": {
+            "description": "Каб падключыць Ваш уліковы запіс Spotify, калі ласка, скарыстайцеся [a link=guide]гэтай інструкцыяй[/a]."
+          }
+        },
+        "discord": {
+          "richPresence": {
+            "header": "Уключыць Rich Presence",
+            "client": "Перад уключэннем пераканайцеся, што Ваш настольны кліент Discord запушчаны",
+            "buttons": {
+              "header": "Кнопкі",
+              "select": {
+                "first": "Выбраць першую:",
+                "second": "Выбраць другую:"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "track": {
+    "source": "З {source}"
+  },
+  "recommended": {
+    "header": "Рэкамендавана Вам",
+    "based": "На аснове Вашых:"
+  },
+  "signup": {
+    "text": "Няма ўліковага запісу?",
+    "link": "Зарэгістравацца"
+  },
+  "login": {
+    "text": "Ужо зарэгістраваны?",
+    "link": "Увайсці"
+  },
+  "passwordReset": {
+    "text": "Забыліся пароль?",
+    "link": "Скінуць",
+    "code": {
+      "sent": "Код для скіду пароля быў адасланы на Вашу пошту"
+    },
+    "updated": {
+      "header": "Ваш пароль быў абноўлены",
+      "content": "Цяпер можаце вярнуцца і ўвайсці"
+    }
+  },
+  "guest": {
+    "continue": "Працягнуць як госць",
+    "nickname": "Госць"
+  },
+  "roles": {
+    "creator": "Стваральнік"
+  },
+  "relationships": {
+    "followed": "Падпісаны(-ая) на Вас",
+    "following": "Вы падпісаны",
+    "follow": "Падпісацца",
+    "unfollow": "Адпісацца"
+  },
+  "memberships": {
+    "joined": "Вы ўступілі",
+    "join": "Уступіць",
+    "leave": "Выйсці"
+  },
+  "message": {
+    "send": "Даслаць паведамленне",
+    "sent": {
+      "header": "Паведамленне было адаслана",
+      "content": "Перайсці да перапіскі"
+    }
+  },
+  "compatibility": {
+    "header": "Ваш узровень сумяшчальнасці з {profileNickname}",
+    "common": "З агульнага ў вас:"
+  },
+  "recommendation": {
+    "similar": "У падобных у {counter}:"
+  },
+  "get": {
+    "active": "Атрыманне {count} з {counter}..."
+  },
+  "import": {
+    "lastfm": {
+      "historyVisible": "Перад загрузкай пераканайцеся, што Ваша гісторыя праслухоўванняў на Last.FM адкрытая."
+    },
+    "active": "Загрузка {count} з {counter}...",
+    "success": {
+      "header": {
+        "files": "{counter} было загружана | {counter} быў загружаны | {counter} было загружана",
+        "tracks": "{counter} было загружана | {counter} была загружана | {counter} было загружана",
+        "playlists": "{counter} было загружана | {counter} быў загружаны | {counter} было загружана"
+      },
+      "content": "Магчыма, Вы захочаце праверыць дадзеныя перад захаваннем"
+    },
+    "error": {
+      "files": "{counter} не ўдалося загрузіць. Калі ласка, пераканайцеся, што метададзеныя правільнага фармату:"
+    }
+  },
+  "save": {
+    "active": "Захаванне {count} з {counter}...",
+    "success": {
+      "library": {
+        "artists": "{counter} было дададзена ў бібліятэку | {counter} быў дадазены ў бібліятэку | {counter} было дададзена ў бібліятэку",
+        "albums": "{counter} было дададзена ў бібліятэку | {counter} быў дадазены ў бібліятэку | {counter} было дададзена ў бібліятэку",
+        "tracks": "{counter} было дададзена ў бібліятэку | {counter} была дададзена ў бібліятэку | {counter} было дададзена ў бібліятэку"
+      },
+      "playlist": {
+        "artists": "{counter} было дададзена ў спіс | {counter} быў дадазены ў спіс | {counter} было дададзена ў спіс",
+        "albums": "{counter} было дададзена ў спіс | {counter} быў дадазены ў спіс | {counter} было дададзена ў спіс",
+        "tracks": "{counter} было дададзена ў спіс | {counter} была дададзена ў спіс | {counter} было дададзена ў спіс"
+      },
+      "playlists": {
+        "playlists": "{counter} было дададзена ў спісы | {counter} быў дадазены ў спісы | {counter} было дададзена ў спісы"
+      },
+      "favorites": {
+        "tracks": "{counter} было дададзена ў абранае | {counter} была дададзена ў абранае | {counter} было дададзена ў абранае"
+      }
+    },
+    "error": "{counter} не ўдалося дадаць:"
+  },
+  "delete": {
+    "active": "Выдаленне {count} з {counter}..."
+  },
+  "connections": {
+    "connect": "Падключыць уліковы запіс",
+    "confirm": {
+      "token": "Зараз адкроецца Ваш браўзер. Пацвердзіце ў ім падключэнне і зноў націсніце на гэтую кнопку.",
+      "code": "Зараз адкроецца Ваш браўзер. Пацвердзіце ў ім падключэнне, устаўце атрыманы код і зноў націсніце на гэтую кнопку."
+    },
+    "disconnect": "Адключыць уліковы запіс"
+  },
+  "accounts": {
+    "premium": "Прэміум"
+  },
+  "noCollection": {
+    "header": {
+      "artists": "Няма выканаўцаў",
+      "albums": "Няма альбомаў",
+      "groups": "Няма груп альбомаў",
+      "tracks": "Няма кампазіцый",
+      "similar": "Няма падобных",
+      "tags": "Няма метак",
+      "posts": "Няма публікацый",
+      "feed": "Няма публікацый",
+      "conversations": "Няма перапісак",
+      "messages": "Няма паведамленняў",
+      "followers": "Няма падпісчыкаў",
+      "following": "Няма падпісак",
+      "recommendations": "Няма рэкамендацый",
+      "playlists": "Няма спісаў",
+      "communities": "Няма суполак",
+      "members": "Няма ўдзельнікаў",
+      "videos": "Няма відэа",
+      "videoChannels": "Няма каналаў відэа",
+      "videoMixes": "Няма складанак відэа",
+      "videoPlaylists": "Няма спісаў відэа",
+      "listeners": "Няма слухачоў",
+      "images": "Няма выяваў",
+      "events": "Няма падзей",
+      "profiles": "Няма профіляў",
+      "shows": "Няма выступаў",
+      "pages": "Няма старонак",
+      "lyrics": "Няма тэкстаў"
+    },
+    "content": "Здаецца, тут нічога няма"
+  },
+  "deleted": {
+    "artist": "Выканаўца быў выдалены",
+    "album": "Альбом быў выдалены",
+    "track": "Кампазіцыя была выдалена",
+    "recommendation": "Рэкамендацыя была выдалена",
+    "playlist": "Спіс быў выдалены",
+    "post": "Публікацыя была выдалена",
+    "comment": "Каментар быў выдалены",
+    "video": "Відэа было выдалена",
+    "videoChannel": "Канал відэа быў выдалены",
+    "videoPlaylist": "Спіс відэа быў выдалены"
+  },
+  "messages": {
+    "welcome": "Вітаю, {profileNickname}"
+  },
+  "profile": {
+    "wasOnline": "Быў(-ла) ў сеціве"
+  },
+  "feed": {
+    "global": "Глабальная стужка"
+  },
+  "about": {
+    "license": "Ліцэнзія {license}",
+    "homepage": "Дамашняя старонка",
+    "contact": "Звязацца"
+  },
+  "private": {
+    "playlist": "Прыватны",
+    "profile": "Прыватны"
+  },
+  "privateModel": {
+    "video": "Прыватнае відэа"
+  },
+  "donate": {
+    "header": "Ахвяраваць",
+    "content": [
+      "muffon - гэта некамерцыйны проект, у якім няма ані рэкламы, ані якіхсьці платных функцый альбо зместу.",
+      "Аднак, вядома ж, ён ня можа існаваць без сродкаў, якія патрэбны на яго распрацоўку і інфраструктуру.",
+      "Шмат часу і намаганняў было ўкладзена ў стварэнне дадзенага праекту, і было б здорава, калі б усё ўкладзенае акупілася.",
+      "Таму я прашу Вашай дапамогі ў падтрымцы muffon.",
+      "<strong>Ці хочаце Вы зрабіць ахвяраванне?</strong>"
+    ],
+    "actions": {
+      "decline": "Не, дзякуй",
+      "later": "Мабыць, пазней",
+      "accept": "Так, вядома"
+    }
+  },
+  "lists": {
+    "simple": "Просты спіс",
+    "table": "Табліца",
+    "extended": "Падрабязны спіс"
+  },
+  "orders": {
+    "createdDesc": "Больш новыя",
+    "createdAsc": "Больш старыя",
+    "updatedDesc": "Нядаўна абноўленыя",
+    "updatedAsc": "Даўно абноўленыя",
+    "artistsCountDesc": "Больш выканаўцаў",
+    "artistsCountAsc": "Менш выканаўцаў",
+    "albumsCountDesc": "Больш альбомаў",
+    "albumsCountAsc": "Менш альбомаў",
+    "tracksCountDesc": "Больш кампазіцый",
+    "tracksCountAsc": "Менш кампазіцый",
+    "followersCountDesc": "Больш падпісчыкаў",
+    "followersCountAsc": "Менш падпісчыкаў",
+    "joinedDesc": "Нядаўна ўступілі",
+    "joinedAsc": "Даўно ўступілі",
+    "membersCountDesc": "Больш удзельнікаў",
+    "membersCountAsc": "Менш удзельнікаў",
+    "listenersCountDesc": "Больш слухачоў",
+    "listenersCountAsc": "Менш слухачоў"
+  },
+  "deletedModel": {
+    "profile": "Выдалены профіль",
+    "playlist": "Выдалены спіс",
+    "community": "Выдаленая суполка",
+    "video": "Выдаленае відэа"
+  },
+  "events": {
+    "created": {
+      "profile": "Створаны профіль",
+      "bookmarkAlbum": "Альбом {modelName} дададзены да закладак",
+      "bookmarkArtist": "Выканаўца {modelName} дададзены да закладак",
+      "bookmarkTrack": "Кампазіцыя {modelName} дададзена да закладак",
+      "bookmarkVideo": "Відэа {modelName} дададзена да закладак",
+      "bookmarkVideoChannel": "Канал відэа {modelName} дададзены да закладак",
+      "bookmarkVideoPlaylist": "Спіс відэа {modelName} дададзены да закладак",
+      "favoriteAlbum": "Альбом {modelName} дададзены да абранага",
+      "favoriteArtist": "Выканаўца {modelName} дададзены да абранага",
+      "favoriteTrack": "Кампазіцыя {modelName} дададзена да абранага",
+      "favoriteVideo": "Відэа {modelName} дададзена да абранага",
+      "libraryAlbum": "Альбом {modelName} дададзены да бібліятэкі",
+      "libraryArtist": "Выканаўца {modelName} дададзены да бібліятэкі",
+      "libraryTrack": "Кампазіцыя {modelName} дададзена да бібліятэкі",
+      "listenedAlbum": "Альбом {modelName} дададзены да праслуханага",
+      "listenedArtist": "Выканаўца {modelName} дададзены да праслуханага",
+      "listenedTrack": "Кампазіцыя {modelName} дададзена да праслуханага",
+      "watchedVideo": "Відэа {modelName} дададзена да прагледжанага",
+      "playlistTrack": "Кампазіцыя {modelName} дададзена да спісу {playlistTitle}",
+      "community": "Створана суполка {modelName}",
+      "relationship": "Вы падпісаліся на {modelName}",
+      "post": "Створана публікацыя {modelName}",
+      "postComment": "Створаны каментар {modelName}",
+      "playlist": "Створаны спіс {modelName}",
+      "conversation": "Вы пачалі перапіску з {modelName}",
+      "membership": "Вы ўступілі ў суполку {modelName}"
+    },
+    "updated": {
+      "profile": "Абноўлены профіль",
+      "community": "Абноўлена суполка {modelName}",
+      "post": "Абноўлена публікацыя {modelName}",
+      "postComment": "Абноўлены каментар {modelName}",
+      "playlist": "Абноўлены спіс {modelName}"
+    },
+    "deleted": {
+      "bookmarkAlbum": "Альбом {modelName} выдалены з закладак",
+      "bookmarkArtist": "Выканаўца {modelName} выдалены з закладак",
+      "bookmarkTrack": "Кампазіцыя {modelName} выдалена з закладак",
+      "bookmarkVideo": "Відэа {modelName} выдалена з закладак",
+      "bookmarkVideoChannel": "Канал відэа {modelName} выдалены з закладак",
+      "bookmarkVideoPlaylist": "Спіс відэа {modelName} выдалены з закладак",
+      "favoriteAlbum": "Альбом {modelName} выдалены з абранага",
+      "favoriteArtist": "Выканаўца {modelName} выдалены з абранага",
+      "favoriteTrack": "Кампазіцыя {modelName} выдалена з абранага",
+      "favoriteVideo": "Відэа {modelName} выдалена з абранага",
+      "libraryAlbum": "Альбом {modelName} выдалены з бібліятэкі",
+      "libraryArtist": "Выканаўца {modelName} выдалены з бібліятэкі",
+      "libraryTrack": "Кампазіцыя {modelName} выдалена з бібліятэкі",
+      "listenedAlbum": "Альбом {modelName} выдалены з праслуханага",
+      "listenedArtist": "Выканаўца {modelName} выдалены з праслуханага",
+      "listenedTrack": "Кампазіцыя {modelName} выдалена з праслуханага",
+      "watchedVideo": "Відэа {modelName} выдалена з прагледжанага",
+      "playlistTrack": "Кампазіцыя {modelName} выдалена са спісу {playlistTitle}",
+      "community": "Выдалена суполка {modelName}",
+      "recommendationArtist": "Выканаўца {modelName} выдалены з рэкамендацый",
+      "recommendationTrack": "Кампазіцыя {modelName} выдалена з рэкамендацый",
+      "relationship": "Вы адпісаліся ад {modelName}",
+      "post": "Выдалена публікацыя {modelName}",
+      "postComment": "Выдалены каментар {modelName}",
+      "playlist": "Выдалены спіс {modelName}",
+      "membership": "Вы выйшлі з суполкі {modelName}"
+    }
+  },
+  "created": {
+    "profile": "На muffon з",
+    "library": "У бібліятэцы з",
+    "community": "Была створана"
+  },
+  "filter": {
+    "include": {
+      "artists": "З выканаўцамі",
+      "tags": "З меткамі"
+    },
+    "exclude": {
+      "artists": "Без выканаўцаў",
+      "tags": "Без метак"
+    }
+  },
+  "keyboardShortcuts": {
+    "header": "Камбінацыі клавіш",
+    "search": "Паказаць панэль пошуку",
+    "audioBackward": "Праматаць аўдыё назад",
+    "audioForward": "Праматаць аўдыё наперад",
+    "radioNextTrack": "Наступная кампазіцыя радыё"
+  },
+  "online": "У сеціве",
+  "error": "Памылка",
+  "more": "Яшчэ...",
+  "loading": "Загрузка...",
+  "warning": "Папярэджанне"
+}
