@@ -57,7 +57,8 @@
 # yalc is used for developing and testing electron-builder but we don't need the files
 .yalc
 yalc.lock
-/release
+/release/*
+!/release/Muffon-2.5.0-debug.apk
 /android/.gradle
 /android/build
 /android/app/build
