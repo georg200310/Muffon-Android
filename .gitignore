@@ -45,7 +45,7 @@
 
 /semantic/tasks
 
-/semantic/dist
+/semantic/dist/*
 !/semantic/dist/semantic.min.css
 !/semantic/dist/semantic.min.js
 !/semantic/dist/semantic.rtl.min.css
